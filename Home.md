@@ -10,4 +10,4 @@
 
 ### Examples
 * Drosophila brain template
-* Drosophila ventral nerve cord template
+* [[Drosophila ventral nerve cord template|Drosophila-VNC-template]]
