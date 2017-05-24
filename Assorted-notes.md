@@ -11,3 +11,11 @@ A displacement field:
 ```
 /nrs/saalfeld/john/projects/flyChemStainAtlas/cmtk_test/MakeAverageBrain/Registration/warp/start-1_F-A5_01_warp_m0g80c8e1e-1x26r4.list/defField.tif
 ```
+```bash
+$echo "356 287 119" | streamxform -- registration
+344.464788 289.786881 113.647421
+```
+This is consistent with the values at `(356,287,119)` in:
+```
+out-[xyz].nrrd
+```
