@@ -5,3 +5,9 @@ IJ.run(imp, "Slice Remover", "first=966 last=1024 increment=1");
 imp.setRoi(275,120,3250,1550);
 IJ.run(imp, "Crop", "");
 ```
+
+### Testing cmtk to displacement field
+A displacement field:
+```
+/nrs/saalfeld/john/projects/flyChemStainAtlas/cmtk_test/MakeAverageBrain/Registration/warp/start-1_F-A5_01_warp_m0g80c8e1e-1x26r4.list/defField.tif
+```
