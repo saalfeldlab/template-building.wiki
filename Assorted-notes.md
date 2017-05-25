@@ -7,6 +7,8 @@ IJ.run(imp, "Crop", "");
 ```
 
 ### Testing cmtk to displacement field
+`cmtk2DField` works after [bug fix to Concatenate](https://github.com/saalfeldlab/template-building/commit/66f34852803fa77592ebf1492ad37011dd1cff91). See [this test](https://github.com/saalfeldlab/template-building/blob/f9d511b935d14c31f9756908e9935f42445ec7ac/src/test/java/cmtk/TestCmtk.java).
+
 A displacement field:
 ```
 /nrs/saalfeld/john/projects/flyChemStainAtlas/cmtk_test/MakeAverageBrain/Registration/warp/start-1_F-A5_01_warp_m0g80c8e1e-1x26r4.list/defField.tif
