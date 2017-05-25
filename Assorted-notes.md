@@ -19,5 +19,5 @@ $echo "356 287 119" | streamxform -- registration
 ```
 This is consistent with the values at `(356,287,119)` in:
 ```
-out-[xyz].nrrd
+dfield-[xyz].nrrd
 ```
