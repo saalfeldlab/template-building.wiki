@@ -1,6 +1,6 @@
 # Comparison with existing template brains
 
-Download links listed by Greg Jefferis [http://flybrain.mrc-lmb.cam.ac.uk/si/bridging/www/brains/].
+[Download links listed by Greg Jefferis](http://flybrain.mrc-lmb.cam.ac.uk/si/bridging/www/brains/).
 
 ## JFRC2
 
