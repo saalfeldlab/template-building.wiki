@@ -8,6 +8,8 @@
 4. Groupwise register
 5. Render template at high resolution
 
+### [[Evaluation|Evaluation]]
+
 ### Examples
 * Drosophila brain template
 * [[Drosophila ventral nerve cord template|Drosophila-VNC-template]]
