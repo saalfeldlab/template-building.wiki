@@ -3,11 +3,12 @@
 ## Distance transform metrics
 | Template |  ants  | antsYang | antsItk4 | cmtk | cmtkHideo | cmtkGreg |
 ---------- | :----: | :------: | :------: | :--: | :-------: | :-----:
-JFRC2010   |   rds  |    rds   |   rds     |      |           | 
-JFRC2013   |   r    |          |          |  rds |    rds    |  rds
-antsGrp    |        |          |          |  rds |    rds    |  rds
+JFRC2010   |   rds  |    rds   |   rds    |      |           | 
+JFRC2013   |   r    |          |    p     |  rds |    rds    |  rds
+antsGrp    |   p    |          |          |  rds |    rds    |  rds
 
 Key:
+p - "registration partially done or in progress"
 r - "registration done"
 d - "distance transform done"
 s - "distance transform stats done" 
