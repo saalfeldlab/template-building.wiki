@@ -8,10 +8,10 @@ JFRC2013   |   r    |          |    p     |  rds |    rds    |  rds
 antsGrp    |   p    |          |          |  rds |    rds    |  rds
 
 Key:
-p - "registration partially done or in progress"
-r - "registration done"
-d - "distance transform done"
-s - "distance transform stats done" 
+* p: "registration partially done or in progress"
+* r: "registration done"
+* d: "distance transform done"
+* s: "distance transform stats done" 
 
 ### What evaluation images belong to the same line?
 From Hideo's email:
