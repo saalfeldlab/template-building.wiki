@@ -1,11 +1,11 @@
 ## Split Gal4 line comparisons
 
 ## Distance transform metrics
-| Template | ants | antsYang | antsItk4 | cmtk | cmtkHideo | cmtkGreg |
----------- | ---- | -------- | -------- | :--: | :-------: | :-----:
-JFRC2010   |  r   |    r     |   r      |      |           | 
-JFRC2013   |  r   |          |          |  rds |    rds    |  rds
-antsGrp    |      |          |          |  rds |    rds    |  rds
+| Template |  ants  | antsYang | antsItk4 | cmtk | cmtkHideo | cmtkGreg |
+---------- | :----: | :------: | :------: | :--: | :-------: | :-----:
+JFRC2010   |   rds  |    rds   |   rds     |      |           | 
+JFRC2013   |   r    |          |          |  rds |    rds    |  rds
+antsGrp    |        |          |          |  rds |    rds    |  rds
 
 Key:
 r - "registration done"
