@@ -1,4 +1,15 @@
 ## Split Gal4 line comparisons
+
+## Distance transform metrics
+| Template | ants | antsYang | antsItk4 | cmtk | cmtkHideo | cmtkGreg |
+---------- | ---- | -------- | -------- | :--: | :-------: | :-----:
+JFRC2010   |      |          |          |      |           | 
+JFRC2013   |      |          |          |      |           | 
+antsGrp    |      |          |          |  r   |    r      |  r
+
+Key:
+r - "registration done" 
+
 ### What evaluation images belong to the same line?
 From Hideo's email:
 ```
