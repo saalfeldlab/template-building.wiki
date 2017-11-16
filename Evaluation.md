@@ -3,12 +3,14 @@
 ## Distance transform metrics
 | Template | ants | antsYang | antsItk4 | cmtk | cmtkHideo | cmtkGreg |
 ---------- | ---- | -------- | -------- | :--: | :-------: | :-----:
-JFRC2010   |      |          |          |      |           | 
-JFRC2013   |      |          |          |      |           | 
-antsGrp    |      |          |          |  r   |    r      |  r
+JFRC2010   |  r   |    r     |   r      |      |           | 
+JFRC2013   |  r   |          |          |  rds |    rds    |  rds
+antsGrp    |      |          |          |  rds |    rds    |  rds
 
 Key:
-r - "registration done" 
+r - "registration done"
+d - "distance transform done"
+s - "distance transform stats done" 
 
 ### What evaluation images belong to the same line?
 From Hideo's email:
