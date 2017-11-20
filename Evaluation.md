@@ -7,8 +7,8 @@ JFRC2010    |   rds  |    rds   |   rds    |  r   |    p      |  r
 JFRC2013    |   r    |          |    p     |  rds |    rds    |  rds
 antsGrp     |   p    |          |          |  rds |    rds    |  rds
 cmtkGrp     |        |          |          |      |           |  
-JFRC2013 lo |        |          |          |      |           |  
-antsGrp lo  |        |          |          |      |           |  
+JFRC2013 lo |  p     |   p      |   p      |  p   |  p        | p
+antsGrp lo  |  p     |   p      |   p      |  p   |  p        | p
 cmtkGrp lo  |        |          |          |      |           |  
 
 Key:
