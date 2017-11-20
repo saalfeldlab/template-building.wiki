@@ -6,6 +6,7 @@
 JFRC2010   |   rds  |    rds   |   rds    |  r   |    p      |  r
 JFRC2013   |   r    |          |    p     |  rds |    rds    |  rds
 antsGrp    |   p    |          |          |  rds |    rds    |  rds
+cmtkGrp    |        |          |          |      |           |  
 
 Key:
 * p: "registration partially done or in progress"
