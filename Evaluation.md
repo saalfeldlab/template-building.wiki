@@ -1,12 +1,15 @@
 ## Split Gal4 line comparisons
 
 ## Distance transform metrics
-| Template |  ants  | antsYang | antsItk4 | cmtk | cmtkHideo | cmtkGreg |
----------- | :----: | :------: | :------: | :--: | :-------: | :-----:
-JFRC2010   |   rds  |    rds   |   rds    |  r   |    p      |  r
-JFRC2013   |   r    |          |    p     |  rds |    rds    |  rds
-antsGrp    |   p    |          |          |  rds |    rds    |  rds
-cmtkGrp    |        |          |          |      |           |  
+| Template  |  ants  | antsYang | antsItk4 | cmtk | cmtkHideo | cmtkGreg |
+----------- | :----: | :------: | :------: | :--: | :-------: | :-----:
+JFRC2010    |   rds  |    rds   |   rds    |  r   |    p      |  r
+JFRC2013    |   r    |          |    p     |  rds |    rds    |  rds
+antsGrp     |   p    |          |          |  rds |    rds    |  rds
+cmtkGrp     |        |          |          |      |           |  
+JFRC2013 lo |        |          |          |      |           |  
+cmtkGrp lo  |        |          |          |      |           |  
+cmtkGrp lo  |        |          |          |      |           |  
 
 Key:
 * p: "registration partially done or in progress"
