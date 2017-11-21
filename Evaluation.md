@@ -10,12 +10,14 @@ cmtkGrp     |        |          |          |      |           |
 JFRC2013 lo |  p     |   p      |   p      |  p   |  p        | p
 antsGrp lo  |  p     |   p      |   p      |  p   |  p        | p
 cmtkGrp lo  |        |          |          |      |           |  
+texture     | w      |   w      |   w      |  w   |  w        | w
 
 Key:
 * p: "registration partially done or in progress"
 * r: "registration done"
 * d: "distance transform done"
 * s: "distance transform stats done" 
+* w: "waiting on some decision" 
 
 ### What evaluation images belong to the same line?
 From Hideo's email:
