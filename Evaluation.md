@@ -5,7 +5,7 @@
 ----------- | :----: | :------: | :------: | :--: | :-------: | :-----:
 JFRC2010    |   rds  |    rds   |   rds    |  rds |    rds    |  rds
 JFRC2013    |   r    |          |    p     |  rds |    rds    |  rds
-antsGrp     |   p    |          |          |  rds |    rds    |  rds
+antsGrp     |   r    |   p      |    p     |  rds |    rds    |  rds
 cmtkGrp     |        |          |          |      |           |  
 JFRC2013 lo |  r     |   r      |   r      |  r   |  r        | r
 antsGrp lo  |  p     |   p      |   p      |  p   |  p        | p
