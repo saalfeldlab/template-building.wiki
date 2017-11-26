@@ -11,7 +11,7 @@ JFRC2013 lo |  r     |   r      |   r      |  r   |  r        | r
 antsGrp lo  |  p     |   p      |   p      |  p   |  p        | p
 cmtkGrp lo  |        |          |          |      |           |  
 texture     | w      |   w      |   w      |  w   |  w        | w
-tefor       |        |          |          |  r   |  r        | r
+tefor       | r      |   r      |   r      |  r   |  r        | r
 
 Key:
 * p: "registration partially done or in progress"
