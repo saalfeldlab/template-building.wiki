@@ -20,6 +20,10 @@ Key:
 * s: "distance transform stats done" 
 * w: "waiting on some decision" 
 
+### Notes 
+* Tefor registration looks much worse than it should
+** Unclear why, but could due to different dynamic range
+
 ### What evaluation images belong to the same line?
 From Hideo's email:
 ```
