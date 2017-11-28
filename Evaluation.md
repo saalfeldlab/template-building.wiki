@@ -8,7 +8,7 @@ JFRC2013    |   r    |          |    p     |  rds |    rds    |  rds
 antsGrp     |   r    |          |          |  rds |    rds    |  rds
 cmtkGrp     |        |          |          |      |           |  
 JFRC2013 lo |  r     |   r      |   r      |  r   |  r        | r
-antsGrp lo  |  r     |   r      |   p      |  r   |  r        | r
+antsGrp lo  |  r     |   r      |   r      |  r   |  r        | r
 cmtkGrp lo  |        |          |          |      |           |  
 texture     | w      |   w      |   w      |  w   |  w        | w
 tefor       | r      |   r      |   r      |  r   |  r        | r
