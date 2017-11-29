@@ -22,7 +22,8 @@ Key:
 
 ### Notes 
 * Tefor registration looks much worse than it should
-** Unclear why, but could due to different dynamic range
+  * Unclear why, but could due to different dynamic range
+    * Yes, this seems to be the case.
 
 ### What evaluation images belong to the same line?
 From Hideo's email:
