@@ -3,11 +3,11 @@
 ## Distance transform metrics
 | Template  |  ants  | antsYang | antsItk4 | cmtk | cmtkHideo | cmtkGreg |
 ----------- | :----: | :------: | :------: | :--: | :-------: | :-----:
-JFRC2010    |   rds  |    rds   |   rds    |  rds |    rds    |  rds
-JFRC2013    |   r    |          |    p     |  rds |    rds    |  rds
-JFRC2013 lo |  r     |   r      |   r      |  r   |  r        | r
-antsGrp     |   r    |          |          |  rds |    rds    |  rds
-antsGrp lo  |  rds   |   rds    |   rds    |  r   |  rds      | rds
+JFRC2010    |   rds  |    rds   |   rds    |  rds |   rds     |  rds
+JFRC2013    |   r    |          |    p     |  rds |   rds     |  rds
+JFRC2013 lo |   rds  |   rds    |   rds    |  rds |   rds     |  rds
+antsGrp     |   r    |          |          |  rds |   rds     |  rds
+antsGrp lo  |  rds   |   rds    |   rds    |  r   |   rds     |  rds
 cmtkGrp     |        |          |          |      |           |  
 cmtkGrp lo  |        |          |          |      |           |  
 texture     | w      |   w      |   w      |  w   |  w        | w
