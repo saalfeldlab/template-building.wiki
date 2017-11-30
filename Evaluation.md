@@ -7,7 +7,7 @@ JFRC2010    |   rds  |    rds   |   rds    |  rds |   rds     |  rds
 JFRC2013    |   r    |          |    p     |  rds |   rds     |  rds
 JFRC2013 lo |   rds  |   rds    |   rds    |  rds |   rds     |  rds
 antsGrp     |   r    |          |          |  rds |   rds     |  rds
-antsGrp lo  |  rds   |   rds    |   rds    |  r   |   rds     |  rds
+antsGrp lo  |  rds   |   rds    |   rds    |  rds |   rds     |  rds
 cmtkGrp     |        |          |          |      |           |  
 cmtkGrp lo  |        |          |          |      |           |  
 texture     | w      |   w      |   w      |  w   |  w        | w
