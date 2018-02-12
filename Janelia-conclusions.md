@@ -3,9 +3,11 @@
 ## Central brain
 
 We have generated a unisex, female, and male central brain template.
-The unisex template is rendered at (0.18um isotropic) and (0.4um CHECK isotropic).
-File paths:
-	/groups/saalfeld/public/fly-template/ FILE
+The unisex template is rendered at:
+* (0.18um isotropic) 
+  * `/groups/saalfeld/public/fly-template/template.tif`
+* and (0.75um isotropic).
+  * `/groups/saalfeld/public/fly-template/UNISEX-template-down.nrrd`	
 
 The male and female are not yet rendered.
 
