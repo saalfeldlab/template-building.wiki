@@ -9,12 +9,13 @@ The unisex template is rendered at:
 * and (0.75um isotropic).
   * `/groups/saalfeld/public/fly-template/UNISEX-template-down.nrrd`	
 
-The male and female are not yet rendered.
+The female template is rendered at:
+* (0.18um isotropic) 
+  * `/groups/saalfeld/public/fly-template/F-template.tif`
+* (0.5um isotropic)
+  * `/groups/saalfeld/public/fly-template/F-flip-antsTemplate-hi-down2_0p5iso.nii`
 
-The male template at resolution () is here:
-
-The female template at resolution () is here:
-	
+The male template at resolution () is here:	
 
 There exists a registration from male to unisex located:
 
