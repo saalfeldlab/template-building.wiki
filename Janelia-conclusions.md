@@ -1,0 +1,77 @@
+# JRC2018 Fly brain template
+
+## Central brain
+
+We have generated a unisex, female, and male central brain template.
+The unisex template is rendered at (0.18um isotropic) and (0.4um CHECK isotropic).
+File paths:
+	/groups/saalfeld/public/fly-template/ FILE
+
+The male and female are not yet rendered.
+
+The male template at resolution () is here:
+
+The female template at resolution () is here:
+	
+
+There exists a registration from male to unisex located:
+
+
+There exists a registration from female to unisex located:
+
+
+The code to apply this transformation is here:
+	FILE (bash script or script with bash jar)
+
+
+* TODO
+	write script to:
+	1) Apply transform CMTK or ants to a brain at some resolution and to some resolution
+	2) Apply the concatenation of a M/F brain registration and bridge registration to an input brain image (at some resolution and to some resolution)
+
+We compared the various templates and registration algorithms with respect to  quality and run time.
+<Add two figures>
+The winners are (sorted by increasing run time):
+	'Algorithm-template'
+	CMTK Hideo - JRC2018
+	CMTK COG - JRC2018
+	ANTs Dog - JRC2018
+
+The winners are (sorted by decreasing quality):
+		ANTs Dog - JRC2018
+		CMTK COG - JRC2018
+		CMTK Hideo - JRC2018
+
+This means that the fastest algorithm has the lowest quality and the fastest has the highest quality.  We suggest trying the fastest algorithm (CMTK Hideo) first for any given brain.  If the quality is not convincing, try the second fastest (CMTK COG).  If the quality is not convincing, try the third (ANTs Dog).  The scripts to perform the registration are here:
+	LOCATION
+
+We suggest to register each brain to the M/F template rather than directly to the unisex template.
+
+
+## VNC
+
+We have generated unisex, female and male ventral nerve cord templates located:
+	LOCATION
+
+There exists a registration from male to unisex located:
+
+
+There exists a registration from female to unisex located:
+
+
+The code to apply this transformation is here:
+	FILE (bash script or script with bash jar)
+
+* TODO
+	write script to:
+	1) Apply transform CMTK or ants to a brain at some resolution and to some resolution
+	2) Apply the concatenation of a M/F brain registration and bridge registration to an input brain image (at some resolution and to some resolution)
+
+We have not done any evaluation, but assume the same parameters to hold for the VNC as for the central brain.  Accordingly, the scripts to register a given VNC into M/F VNC template space are located:
+	LOCATION
+
+
+
+## OTHER TODOS
+* TODO
+	Try ANTs Dog without the last level to see how much faster it is, and how much the quality suffers.
