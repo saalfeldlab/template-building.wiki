@@ -4,7 +4,7 @@
 
 We have generated a unisex, female, and male central brain template.
 The unisex template is rendered at:
-* (0.18um isotropic) 
+* (~0.19um isotropic) 
   * `/groups/saalfeld/public/fly-template/template.tif`
 * and (0.75um isotropic).
   * `/groups/saalfeld/public/fly-template/UNISEX-template-down.nrrd`	
@@ -55,7 +55,7 @@ We suggest to register each brain to the M/F template rather than directly to th
 
 ## VNC
 
-We have generated unisex, female and male ventral nerve cord templates, the raw versions of which are located:
+We have generated unisex, female and male ventral nerve cord templates, (rendered at ~0.19um isotropic resolution) the raw versions of which are located:
 * Unisex
   * /groups/saalfeld/public/vnc-template/UNISEX-VNC-average.tif
 * Female
