@@ -55,13 +55,14 @@ We suggest to register each brain to the M/F template rather than directly to th
 
 ## VNC
 
-We have generated unisex, female and male ventral nerve cord templates located:
+We have generated unisex, female and male ventral nerve cord templates, the raw versions of which are located:
 * Unisex
   * /groups/saalfeld/public/vnc-template/UNISEX-VNC-average.tif
 * Female
   * /groups/saalfeld/public/vnc-template/F-VNC-average.tif
 * Male
   * /groups/saalfeld/public/vnc-template/M-VNC-average.tif
+
 
 There exists a registration from male to unisex located:
 
@@ -80,7 +81,10 @@ The code to apply this transformation is here:
 We have not done any evaluation, but assume the same parameters to hold for the VNC as for the central brain.  Accordingly, the scripts to register a given VNC into M/F VNC template space are located:
 	LOCATION
 
+### VNC TODOs
 
+* center in field-of-view
+* Generate bridging registrations
 
 ## OTHER TODOS
 * TODO
