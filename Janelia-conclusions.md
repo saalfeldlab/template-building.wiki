@@ -57,9 +57,11 @@ We suggest to register each brain to the M/F template rather than directly to th
 
 ## VNC
 
-We have generated unisex, female and male ventral nerve cord templates, (rendered at ~0.19um isotropic resolution) the raw versions of which are located:
-* Unisex
+We have generated unisex, female and male ventral nerve cord templates, (rendered at ~0.19um isotropic resolution), different versions of which are located:
+* Unisex (raw)
   * /groups/saalfeld/public/vnc-template/UNISEX-VNC-average.tif
+* Unisex (cropped)
+  * /groups/saalfeld/public/vnc-template/UNISEX-VNC-average-crop.tif
 * Female
   * /groups/saalfeld/public/vnc-template/F-VNC-average.tif
 * Male
