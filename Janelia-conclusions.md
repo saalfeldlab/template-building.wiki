@@ -5,7 +5,8 @@
 We have generated a unisex, female, and male central brain template.
 The unisex template is rendered at:
 * (~0.19um isotropic) 
-  * `/groups/saalfeld/public/fly-template/template.tif`
+  * `/groups/saalfeld/public/jrc2018/JRC2018_UNISEX_HRiso.nrrd`
+    * This is symmetric around x-coordinate (1666 pixel / 313.65um) 
 * and (0.75um isotropic).
   * `/groups/saalfeld/public/fly-template/UNISEX-template-down.nrrd`	
 
