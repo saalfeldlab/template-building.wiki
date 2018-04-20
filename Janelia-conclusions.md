@@ -2,6 +2,24 @@
 
 ## Central brain
 
+### Image file locations 
+
+All images are located in this directory:  
+`/groups/saalfeld/public/jrc2018`
+
+|  Resolution | Unisex | Female | Male |
+| ----------- | ------ | ------ | ---- |
+| 0.1882680 um isotropic | JRC2018_UNISEX_HRiso.nrrd | JRC2018_FEMALE_HRiso.nrrd | JRC2018_MALE_HRiso.nrrd |
+| 0.38 um isotropic | JRC2018_UNISEX_38um_iso.nrrd | JRC2018_FEMALE_38um_iso.nrrd | JRC2018_MALE_38um_iso.nrrd |
+| 0.44 um isotropic | JRC2018_UNISEX_40x.nrrd | JRC2018_FEMALE_40x.nrrd | JRC2018_MALE_40x.nrrd |
+| 0.6214809 um isotropic | JRC2018_UNISEX_20x_gen1_iso.nrrd | JRC2018_FEMALE_20x_gen1_iso.nrrd | JRC2018_MALE_20x_gen1_iso.nrrd |
+| 0.6214809 x 0.6214809 x 1.0 | JRC2018_UNISEX_20x_gen1.nrrd | JRC2018_FEMALE_20x_gen1.nrrd | JRC2018_MALE_20x_gen1.nrrd |
+| 0.5189161 um isotropic | JRC2018_UNISEX_20xHR_iso.nrrd | JRC2018_FEMALE_20xHR_iso.nrrd | JRC2018_MALE_20xHR_iso.nrrd |
+| 0.5189161 x 0.5189161 x 1.0 um isotropic | JRC2018_UNISEX_20xHR.nrrd | JRC2018_FEMALE_20xHR.nrrd | JRC2018_MALE_20xHR.nrrd |
+
+
+
+### Summary
 We have generated a unisex, female, and male central brain template.
 The unisex template is rendered at:
 * (0.1882680um isotropic) 
