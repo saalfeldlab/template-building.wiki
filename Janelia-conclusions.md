@@ -91,3 +91,10 @@ We have not done any evaluation, but assume the same parameters to hold for the 
 ## OTHER TODOS
 * TODO
 	Try ANTs Dog without the last level to see how much faster it is, and how much the quality suffers.
+
+## General code and scripts
+
+* Run registration at one resolution, produce output at a different resolution:
+  * `/groups/saalfeld/public/jrc2018/example/registerRender`
+* Script that downsamples highest resolution images
+  * /groups/saalfeld/public/jrc2018/code/downsampling
