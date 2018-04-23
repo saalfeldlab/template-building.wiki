@@ -1,6 +1,7 @@
 # JRC2018 Fly brain template
 
 ## Central brain
+We have generated a unisex, female, and male central brain template.
 
 ### Image file locations 
 
@@ -17,26 +18,7 @@ All images are located in this directory:
 | 0.5189161 um isotropic | JRC2018_UNISEX_20xHR_iso.nrrd | JRC2018_FEMALE_20xHR_iso.nrrd | JRC2018_MALE_20xHR_iso.nrrd |
 | 0.5189161 x 0.5189161 x 1.0 um | JRC2018_UNISEX_20xHR.nrrd | JRC2018_FEMALE_20xHR.nrrd | JRC2018_MALE_20xHR.nrrd |
 
-
-
 ### Summary
-We have generated a unisex, female, and male central brain template.
-The unisex template is rendered at:
-* (0.1882680um isotropic) 
-  * `/groups/saalfeld/public/jrc2018/JRC2018_UNISEX_HRiso.nrrd`
-    * This is symmetric around x-coordinate (1666 pixel / 313.65um) 
-* and (0.75um isotropic).
-  * `/groups/saalfeld/public/fly-template/UNISEX-template-down.nrrd`	
-
-The female template is rendered at:
-* (0.1882680um isotropic) 
-  * `/groups/saalfeld/public/fly-template/F-template.tif`
-* (0.5um isotropic)
-  * `/groups/saalfeld/public/fly-template/F-flip-antsTemplate-hi-down2_0p5iso.nii`
-
-The male template at resolution () is here:
-* (0.1882680um isotropic) 
-  * `/groups/saalfeld/public/fly-template/M-template.tif`
 
 There exists a registration from male to unisex located:
 
@@ -61,7 +43,7 @@ The winners are (sorted by increasing run time):
 	CMTK COG - JRC2018
 	ANTs Dog - JRC2018
 
-The winners are (sorted by decreasing quality):
+The winners are (sorted by decreasing quality / increasing speed ):
 		ANTs Dog - JRC2018
 		CMTK COG - JRC2018
 		CMTK Hideo - JRC2018
@@ -75,6 +57,7 @@ We suggest to register each brain to the M/F template rather than directly to th
 
 
 ## VNC
+We have generated unisex, female and male ventral nerve cord templates.
 
 ### Image file locations
 |  Resolution | Unisex | Female | Male |
@@ -83,20 +66,6 @@ We suggest to register each brain to the M/F template rather than directly to th
 | 0.461122 x 0.461122 x 0.700000 um | JRC2018_VNC_UNISEX_447.nrrd | JRC2018_VNC_FEMALE_447.nrrd | JRC2018_VNC_MALE_447.nrrd |
 
 ### Summary
-
-We have generated unisex, female and male ventral nerve cord templates, (rendered at 0.1882680um isotropic resolution), different versions of which are located:
-* Unisex (raw)
-  * /groups/saalfeld/public/vnc-template/UNISEX-VNC-average.tif.gz
-* Unisex (cropped)
-  * /groups/saalfeld/public/vnc-template/UNISEX-VNC-average-crop.tif
-* Female (raw)
-  * /groups/saalfeld/public/vnc-template/F-VNC-average.tif.gz
-* Female (cropped)
-  * /groups/saalfeld/public/vnc-template/F-VNC-average-crop.tif
-* Male (raw)
-  * /groups/saalfeld/public/vnc-template/M-VNC-average.tif.gz
-* Male (cropped)
-  * /groups/saalfeld/public/vnc-template/M-VNC-average-crop.tif
 
 There exists a registration from male to unisex located:
 
@@ -117,7 +86,6 @@ We have not done any evaluation, but assume the same parameters to hold for the 
 
 ### VNC TODOs
 
-* center in field-of-view
 * Generate bridging registrations
 
 ## OTHER TODOS
