@@ -100,5 +100,5 @@ We have not done any evaluation, but assume the same parameters to hold for the 
   * /groups/saalfeld/public/jrc2018/code/downsampling
 * How to downsample an image
   * `downsampleGauss -i <input image> -o <output image> -r "rx,ry,rz" -j <number of threads (optional)>`
-  * where `rx`, `ry`, and `rz` are the desired x, y, and z-resolutions
-  * See above for examples 
+    * where `rx`, `ry`, and `rz` are the desired x, y, and z-resolutions
+    * See `registerRender` script above for examples 
