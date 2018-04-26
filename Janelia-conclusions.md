@@ -24,11 +24,17 @@ All images are located in this directory:
 | Female to Unisex | /groups/saalfeld/public/jrc2018/transformations/U-F_bridge |
 | Male to Unisex | /groups/saalfeld/public/jrc2018/transformations/U-M_bridge |
 
+#### Examples
+*  Female to unisex
+```
+/groups/saalfeld/public/jrc2018/code/femaleToUnisex <moving-image-in-jrc2018_MALE-space> <target-image-in-jrc_UNISEX-space> <output-file>
+```
+*  Male to unisex
+```
+/groups/saalfeld/public/jrc2018/code/maleToUnisex <moving-image-in-jrc2018_FEMALE-space> <target-image-in-jrc_UNISEX-space> <output-file>
+```
+
 ### Summary
-
-The code to apply this transformation is here:
-	FILE (bash script or script with bash jar)
-
 
 * TODO
 	write script to:
@@ -71,22 +77,24 @@ We have generated unisex, female and male ventral nerve cord templates.
 | Female to Unisex | /groups/saalfeld/public/jrc2018VNC/transformations/U-F_bridge |
 | Male to Unisex | /groups/saalfeld/public/jrc2018VNC/transformations/U-M_bridge |
 
-### Summary
+#### Examples
+*  Female to unisex
+```
+/groups/saalfeld/public/jrc2018/code/femaleToUnisexVNC <moving-image-in-jrc2018_MALE-space> <target-image-in-jrc_UNISEX-space> <output-file>
+```
+*  Male to unisex
+```
+/groups/saalfeld/public/jrc2018/code/maleToUnisexVNC <moving-image-in-jrc2018_FEMALE-space> <target-image-in-jrc_UNISEX-space> <output-file>
+```
 
-The code to apply this bridging transformations is here:
-	FILE (bash script or script with bash jar)
+### Summary
 
 * TODO
 	write script to:
 	1) Apply transform CMTK or ants to a brain at some resolution and to some resolution
 	2) Apply the concatenation of a M/F brain registration and bridge registration to an input brain image (at some resolution and to some resolution)
 
-We have not done any evaluation, but assume the same parameters to hold for the VNC as for the central brain.  Accordingly, the scripts to register a given VNC into M/F VNC template space are located:
-	LOCATION
-
-### VNC TODOs
-
-* Generate bridging registrations
+We have not done evaluation, but assume the same parameters to hold for the VNC as for the central brain.  
 
 ## OTHER TODOS
 * TODO
