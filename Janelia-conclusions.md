@@ -44,15 +44,14 @@ All images are located in this directory:
 We compared the various templates and registration algorithms with respect to  quality and run time.
 <Add two figures>
 The winners are (sorted by increasing run time):
-	'Algorithm-template'
-	CMTK Hideo - JRC2018
-	CMTK COG - JRC2018
-	ANTs Dog - JRC2018
+* CMTK Hideo - JRC2018
+* CMTK COG - JRC2018
+* ANTs Dog - JRC2018
 
 The winners are (sorted by decreasing quality / increasing speed ):
-		ANTs Dog - JRC2018
-		CMTK COG - JRC2018
-		CMTK Hideo - JRC2018
+* ANTs Dog - JRC2018
+* CMTK COG - JRC2018
+* CMTK Hideo - JRC2018
 
 This means that the fastest algorithm has the lowest quality and the fastest has the highest quality.  We suggest trying the fastest algorithm (CMTK Hideo) first for any given brain.  If the quality is not convincing, try the second fastest (CMTK COG).  If the quality is not convincing, try the third (ANTs Dog).  The scripts to perform the registration are here:
 1. [cmtkHideo](https://github.com/saalfeldlab/template-building/blob/master/scripts/regScripts/cmtkHideo)
