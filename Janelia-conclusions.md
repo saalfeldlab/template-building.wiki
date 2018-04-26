@@ -26,12 +26,6 @@ All images are located in this directory:
 
 ### Summary
 
-There exists a registration from male to unisex located:
-
-
-There exists a registration from female to unisex located:
-
-
 The code to apply this transformation is here:
 	FILE (bash script or script with bash jar)
 
@@ -71,15 +65,15 @@ We have generated unisex, female and male ventral nerve cord templates.
 | 0.1882680 um isotropic | JRC2018_VNC_UNISEX_HRiso.nrrd | JRC2018_VNC_FEMALE_HRiso.nrrd | JRC2018_VNC_MALE_HRiso.nrrd |
 | 0.461122 x 0.461122 x 0.700000 um | JRC2018_VNC_UNISEX_447.nrrd | JRC2018_VNC_FEMALE_447.nrrd | JRC2018_VNC_MALE_447.nrrd |
 
+### Bridge transformation locations 
+| Bridge | location |
+| ------ | -------- |
+| Female to Unisex | /groups/saalfeld/public/jrc2018VNC/transformations/U-F_bridge |
+| Male to Unisex | /groups/saalfeld/public/jrc2018VNC/transformations/U-M_bridge |
+
 ### Summary
 
-There exists a registration from male to unisex located:
-
-
-There exists a registration from female to unisex located:
-
-
-The code to apply this transformation is here:
+The code to apply this bridging transformations is here:
 	FILE (bash script or script with bash jar)
 
 * TODO
