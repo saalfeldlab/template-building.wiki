@@ -18,6 +18,12 @@ All images are located in this directory:
 | 0.5189161 um isotropic | JRC2018_UNISEX_20xHR_iso.nrrd | JRC2018_FEMALE_20xHR_iso.nrrd | JRC2018_MALE_20xHR_iso.nrrd |
 | 0.5189161 x 0.5189161 x 1.0 um | JRC2018_UNISEX_20xHR.nrrd | JRC2018_FEMALE_20xHR.nrrd | JRC2018_MALE_20xHR.nrrd |
 
+### Bridge transformation locations 
+| Bridge | location |
+| ------ | -------- |
+| Female to Unisex | /groups/saalfeld/public/jrc2018/transformations/U-F_bridge |
+| Male to Unisex | /groups/saalfeld/public/jrc2018/transformations/U-M_bridge |
+
 ### Summary
 
 There exists a registration from male to unisex located:
