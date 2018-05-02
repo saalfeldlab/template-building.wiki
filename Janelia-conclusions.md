@@ -84,9 +84,13 @@ We recommend registering each brain to the M/F template rather than directly to 
 We have not yet done evaluation, but expect the conclusions drawn for the central brain will apply for the VNC as well
 
 ## General code and scripts
-
+* Register and render:
+  * `/groups/saalfeld/public/jrc2018/code/runRegistrationAndRender`
+  * `runRegistrationAndRender -m <moving image> -t <target image> -s <image defining space to render into> -o <output 
+name> -r <registration script>`
+  * Example using cmtk: `/groups/saalfeld/public/jrc2018/examples/cmtk_registration_and_render/run`
 * Run registration at one resolution, produce output at a different resolution:
-  * `/groups/saalfeld/public/jrc2018/example/registerRender`
+  * `/groups/saalfeld/public/jrc2018/examples/transforms_and_bridges/registerRender`
 * Script that downsamples highest resolution images
   * /groups/saalfeld/public/jrc2018/code/downsampling
 * How to downsample an image
