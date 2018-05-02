@@ -36,11 +36,6 @@ All images are located in this directory:
 
 ### Summary
 
-* TODO
-	write script to:
-	1) Apply transform CMTK or ants to a brain at some resolution and to some resolution
-	2) Apply the concatenation of a M/F brain registration and bridge registration to an input brain image (at some resolution and to some resolution)
-
 We compared the various templates and registration algorithms with respect to  quality and run time.
 <Add two figures>
 The winners are (sorted by increasing run time):
@@ -87,11 +82,6 @@ We have generated unisex, female and male ventral nerve cord templates.
 ```
 
 ### Summary
-
-* TODO
-	write script to:
-	1) Apply transform CMTK or ants to a brain at some resolution and to some resolution
-	2) Apply the concatenation of a M/F brain registration and bridge registration to an input brain image (at some resolution and to some resolution)
 
 We have not done evaluation, but assume the same parameters to hold for the VNC as for the central brain.  
 
