@@ -95,10 +95,6 @@ We have generated unisex, female and male ventral nerve cord templates.
 
 We have not done evaluation, but assume the same parameters to hold for the VNC as for the central brain.  
 
-## OTHER TODOS
-* TODO
-	Try ANTs Dog without the last level to see how much faster it is, and how much the quality suffers.
-
 ## General code and scripts
 
 * Run registration at one resolution, produce output at a different resolution:
