@@ -80,6 +80,10 @@ This means that the fastest algorithm has the lowest quality and the fastest has
 
 We recommend registering each brain to the M/F template rather than directly to the unisex template.
 
+#### Resolution
+We have preliminary tests measuring registration quality across different resolutions:
+`(0.6um, 1.2um, and 2.4um isotropic)` using the [cmtkCOG](https://github.com/saalfeldlab/template-building/blob/master/scripts/regScripts/cmtkCOG) as the registration algorithm, and found that quality was nearly identical for all three resolutions.
+
 ### Ventral nerve cord
 We have not yet done evaluation, but expect the conclusions drawn for the central brain will apply for the VNC as well
 
