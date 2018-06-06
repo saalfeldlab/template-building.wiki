@@ -19,6 +19,7 @@ All images are located in this directory:
 | 0.5189161 x 0.5189161 x 1.0 um | JRC2018_UNISEX_20xHR.nrrd | JRC2018_FEMALE_20xHR.nrrd | JRC2018_MALE_20xHR.nrrd |
 
 ### Bridge transformation locations 
+**NOTE: MALE-UNISEX IS CURRENTLY BROKEN (2018 JUN 6) BECAUSE JB RESAMPLED THE MALE TEMPLATE AT THE REQUEST OF HO**
 | Bridge | location |
 | ------ | -------- |
 | Female to Unisex | /groups/saalfeld/public/jrc2018/transformations/U-F_bridge |
