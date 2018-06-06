@@ -20,6 +20,7 @@ All images are located in this directory:
 
 ### Bridge transformation locations 
 **NOTE: MALE-UNISEX IS CURRENTLY BROKEN (2018 JUN 6) BECAUSE JB RESAMPLED THE MALE TEMPLATE AT THE REQUEST OF HO**
+
 | Bridge | location |
 | ------ | -------- |
 | Female to Unisex | /groups/saalfeld/public/jrc2018/transformations/U-F_bridge |
