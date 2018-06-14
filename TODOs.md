@@ -14,8 +14,9 @@
    * > ANTS will output float images
 which you can convert to other types with the ANTS
 ConvertImagePixelType tool.
-* Compress the templates
-
+* The template data:
+   * Convert to 16bit
+   * Compress
 
 ## TODOs
 *  Try ANTs Dog without the last level to see how much faster it is, and how much the quality suffers.
