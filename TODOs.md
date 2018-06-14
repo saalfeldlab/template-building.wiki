@@ -8,7 +8,7 @@
    * [x] JRC18 U - JFRC13
    * [x] JRC18 U - JRC18 F
    * [x] JRC18 U - JRC18 M
-   * [ ] JRC18 F - JRC18 M ( in progress )
+   * [x] JRC18 F - JRC18 M
 * Ensure bridging scripts using ANTs preserve bit-depth (8 & 16 bit)
    * ANTs won't "internally" do the conversion - we'll just have to do it after the fact [see here](https://github.com/ANTsX/ANTs/blob/master/README.txt) 
    * > ANTS will output float images
