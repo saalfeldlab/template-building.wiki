@@ -29,3 +29,8 @@ This is consistent with the values at `(356,287,119)` in:
 ```
 dfield-[xyz].nrrd
 ```
+### Relative x-y scalings between templates
+* JFRC10 to JRC18 : 1.0
+* JFRC13 to JRC18 : 1.0
+* FCWB to JRC18 : 0.513
+* Tefor to JRC18: 0.973
