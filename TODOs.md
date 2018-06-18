@@ -13,7 +13,7 @@
    * ANTs won't "internally" do the conversion - we'll just have to do it after the fact [see here](https://github.com/ANTsX/ANTs/blob/master/README.txt) 
    * > ANTS will output float images which you can convert to other types with the ANTS
 ConvertImagePixelType tool.
-   * Alternatively, convert every transform to a nrrd format the CMTK likes, and use CMTK to apply the transforms
+   * Alternatively, convert every transform to a nrrd format that CMTK likes, and use CMTK to apply the transforms
 
 * The template data:
    * [x] Convert to 16bit
