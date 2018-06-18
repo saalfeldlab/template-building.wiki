@@ -15,8 +15,8 @@
 which you can convert to other types with the ANTS
 ConvertImagePixelType tool.
 * The template data:
-   * Convert to 16bit
-   * Compress
+   * [x] Convert to 16bit
+   * [x] Compress
 
 ## TODOs
 *  Try ANTs Dog without the last level to see how much faster it is, and how much the quality suffers.
