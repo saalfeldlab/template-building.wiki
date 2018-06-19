@@ -14,6 +14,20 @@ imp.setRoi(100,100,800,425);
 IJ.run(imp, "Crop", "");
 ```
 
+### Applying displacement fields with reformatx
+* Forward transforms:
+   * (transforming moving to reference)
+```
+reformatx --floating <moving> -o <output> <reference> <displacement field> <the affine> 
+```
+
+* Inverse transforms:
+   * (transforming reference to moving)
+```
+reformatx --floating <referece> -o <output> <moving> -i <the affine> <inverse displacement field>
+```
+
+
 ### Testing cmtk to displacement field
 `cmtk2DField` works after [bug fix to Concatenate](https://github.com/saalfeldlab/template-building/commit/66f34852803fa77592ebf1492ad37011dd1cff91). See [this test](https://github.com/saalfeldlab/template-building/blob/f9d511b935d14c31f9756908e9935f42445ec7ac/src/test/java/cmtk/TestCmtk.java).
 
