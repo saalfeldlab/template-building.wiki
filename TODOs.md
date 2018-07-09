@@ -6,9 +6,6 @@
 ConvertImagePixelType tool.
    * Alternatively, convert every transform to a nrrd format that CMTK likes, and use CMTK to apply the transforms
 
-* The template data:
-   * [x] Convert to 16bit
-   * [x] Compress
 
 ## TODOs
 *  Try ANTs Dog without the last level to see how much faster it is, and how much the quality suffers.
