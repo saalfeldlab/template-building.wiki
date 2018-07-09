@@ -22,12 +22,19 @@ Copies saved as unsigned 16-bit integers are located in:
 | 0.5189161 x 0.5189161 x 1.0 um | JRC2018_UNISEX_20xHR.nrrd | JRC2018_FEMALE_20xHR.nrrd | JRC2018_MALE_20xHR.nrrd |
 
 ### Bridge transformation locations 
-**NOTE: MALE-UNISEX IS CURRENTLY BROKEN (2018 JUN 6) BECAUSE JB RESAMPLED THE MALE TEMPLATE AT THE REQUEST OF HO**
 
 | Bridge | location |
+| Bridge | location |
 | ------ | -------- |
-| Female to Unisex | /groups/saalfeld/public/jrc2018/transformations/U-F_bridge |
-| Male to Unisex | /groups/saalfeld/public/jrc2018/transformations/U-M_bridge |
+| Female to Unisex | /groups/saalfeld/public/jrc2018/transformations/jrc2018U-jrc2018F |
+| Male to Unisex | /groups/saalfeld/public/jrc2018/transformations/jrc2018U-jrc2018M |
+| Female to Male | /groups/saalfeld/public/jrc2018/transformations/jrc2018U-jrc2018M |
+|  Inter-template bridges |  |
+| JRC18 F - JFRC10 | /groups/saalfeld/public/jrc2018/transformations/jrc2018F-jrc2010 |
+| JRC18 M - JFRC10 | /groups/saalfeld/public/jrc2018/transformations/jrc2018M-jrc2010 |
+| JRC18 F - JFRC13 | /groups/saalfeld/public/jrc2018/transformations/jrc2018F-jrc2013 |
+| JRC18 M - JFRC13 | /groups/saalfeld/public/jrc2018/transformations/jrc2018M-jrc2013 |
+
 
 #### Examples
 *  Female to unisex
@@ -54,12 +61,6 @@ We have generated unisex, female and male ventral nerve cord templates.
 | Female to Unisex | /groups/saalfeld/public/jrc2018VNC/transformations/jrc2018U-jrc2018F |
 | Male to Unisex | /groups/saalfeld/public/jrc2018VNC/transformations/jrc2018U-jrc2018M |
 | Female to Male | /groups/saalfeld/public/jrc2018VNC/transformations/jrc2018U-jrc2018M |
-|  Inter-template bridges |  |
-| JRC18 F - JFRC10 | /groups/saalfeld/public/jrc2018VNC/transformations/jrc2018F-jrc2010 |
-| JRC18 M - JFRC10 | /groups/saalfeld/public/jrc2018VNC/transformations/jrc2018M-jrc2010 |
-| JRC18 F - JFRC13 | /groups/saalfeld/public/jrc2018VNC/transformations/jrc2018F-jrc2013 |
-| JRC18 M - JFRC13 | /groups/saalfeld/public/jrc2018VNC/transformations/jrc2018M-jrc2013 |
-
 
 #### Examples
 *  Female to unisex
