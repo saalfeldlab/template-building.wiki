@@ -1,3 +1,0 @@
-## Brain templates
-
-## Bridging transformations
