@@ -8,6 +8,9 @@ We have generated a unisex, female, and male central brain template.
 All images are located in this directory:  
 `/groups/saalfeld/public/jrc2018`
 
+Copies saved as unsigned 16-bit integers are located in:
+`/groups/saalfeld/public/jrc2018/ushort`
+
 |  Resolution | Unisex | Female | Male |
 | ----------- | ------ | ------ | ---- |
 | 0.1882680 um isotropic | JRC2018_UNISEX_HRiso.nrrd | JRC2018_FEMALE_HRiso.nrrd | JRC2018_MALE_HRiso.nrrd |
