@@ -24,7 +24,6 @@ Copies saved as unsigned 16-bit integers are located in:
 ### Bridge transformation locations 
 
 | Bridge | location |
-| Bridge | location |
 | ------ | -------- |
 | Female to Unisex | /groups/saalfeld/public/jrc2018/transformations/jrc2018U-jrc2018F |
 | Male to Unisex | /groups/saalfeld/public/jrc2018/transformations/jrc2018U-jrc2018M |
