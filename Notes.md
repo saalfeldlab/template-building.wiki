@@ -10,3 +10,4 @@ ConvertImagePixelType tool.
 ## TODOs
 *  Try ANTs Dog without the last level to see how much faster it is, and how much the quality suffers.
    * Conclusion: it's not that much faster
+* Develop compressed transformation format as discussed with Greg (scaled 16bit integer offsets compressed with GZIP, stored as HDF5), provide converters to nrrd and nii, develop efficient warp tool (for both point coordinates and image volumes) that accepts the compressed format.
