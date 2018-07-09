@@ -48,19 +48,15 @@ We have generated unisex, female and male ventral nerve cord templates.
 ### Bridge transformation
 | Bridge | location |
 | ------ | -------- |
-| Female to Unisex | /groups/saalfeld/public/jrc2018VNC/transformations/U-F_bridge |
-| Male to Unisex | /groups/saalfeld/public/jrc2018VNC/transformations/U-M_bridge |
+| Female to Unisex | /groups/saalfeld/public/jrc2018VNC/transformations/jrc2018U-jrc2018F |
+| Male to Unisex | /groups/saalfeld/public/jrc2018VNC/transformations/jrc2018U-jrc2018M |
+| Female to Male | /groups/saalfeld/public/jrc2018VNC/transformations/jrc2018U-jrc2018M |
+|  Inter-template bridges |  |
+| JRC18 F - JFRC10 | /groups/saalfeld/public/jrc2018VNC/transformations/jrc2018F-jrc2010 |
+| JRC18 M - JFRC10 | /groups/saalfeld/public/jrc2018VNC/transformations/jrc2018M-jrc2010 |
+| JRC18 F - JFRC13 | /groups/saalfeld/public/jrc2018VNC/transformations/jrc2018F-jrc2013 |
+| JRC18 M - JFRC13 | /groups/saalfeld/public/jrc2018VNC/transformations/jrc2018M-jrc2013 |
 
-#### Inter-template bridges
-   * [x] JRC18 F - JFRC10
-   * [x] JRC18 M - JFRC10
-   * [x] JRC18 U - JFRC10
-   * [x] JRC18 F - JFRC13
-   * [x] JRC18 M - JFRC13
-   * [x] JRC18 U - JFRC13
-   * [x] JRC18 U - JRC18 F
-   * [x] JRC18 U - JRC18 M
-   * [x] JRC18 F - JRC18 M
 
 #### Examples
 *  Female to unisex
