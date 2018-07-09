@@ -8,7 +8,7 @@ We have generated a unisex, female, and male central brain template.
 All images are located in this directory:  
 `/groups/saalfeld/public/jrc2018`
 
-Copies saved as unsigned 16-bit integers are located in:
+Copies saved as unsigned 16-bit integers are located in:  
 `/groups/saalfeld/public/jrc2018/ushort`
 
 |  Resolution | Unisex | Female | Male |
