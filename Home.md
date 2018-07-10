@@ -21,7 +21,9 @@ Copies saved as unsigned 16-bit integers are located in:
 | 0.5189161 um isotropic | JRC2018_UNISEX_20xHR_iso.nrrd | JRC2018_FEMALE_20xHR_iso.nrrd | JRC2018_MALE_20xHR_iso.nrrd |
 | 0.5189161 x 0.5189161 x 1.0 um | JRC2018_UNISEX_20xHR.nrrd | JRC2018_FEMALE_20xHR.nrrd | JRC2018_MALE_20xHR.nrrd |
 
-### Bridge transformation locations 
+### Bridge transformations 
+
+These bridges were computed with ANTs. These displacement fields and transform files are stored in the folders tabulated below. Also in the folder are copies of the transforms that work with CMTK's `reformatx` command. [See this page](https://github.com/saalfeldlab/template-building/wiki/Transform-conversion) for how the conversion was done.
 
 | Bridge | location |
 | ------ | -------- |
