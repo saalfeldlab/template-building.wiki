@@ -25,6 +25,8 @@ Copies saved as unsigned 16-bit integers are located in:
 
 These bridges were computed with ANTs. These displacement fields and transform files are stored in the folders tabulated below. Also in the folder are copies of the transforms that work with CMTK's `reformatx` command. [See this page](https://github.com/saalfeldlab/template-building/wiki/Transform-conversion) for how the conversion was done.
 
+The first template in each pair is the "target" for registration.
+
 | Bridge | location |
 | ------ | -------- |
 | Female to Unisex | /groups/saalfeld/public/jrc2018/transformations/jrc2018U-jrc2018F |
