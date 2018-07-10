@@ -33,7 +33,8 @@ Copies saved as unsigned 16-bit integers are located in:
 | JRC18 M - JFRC10 | /groups/saalfeld/public/jrc2018/transformations/jrc2018M-jrc2010 |
 | JRC18 F - JFRC13 | /groups/saalfeld/public/jrc2018/transformations/jrc2018F-jrc2013 |
 | JRC18 M - JFRC13 | /groups/saalfeld/public/jrc2018/transformations/jrc2018M-jrc2013 |
-
+| JRC18 F - FCWB | /groups/saalfeld/public/jrc2018/transformations/jrc2018F-FCWB |
+| JRC18 F - FCWB | /groups/saalfeld/public/jrc2018/transformations/jrc2018M-FCWB |
 
 #### Examples
 *  Female to unisex
