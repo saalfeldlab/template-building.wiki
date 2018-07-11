@@ -50,6 +50,28 @@ The first template in each pair is the "target" for registration.
 /groups/saalfeld/public/jrc2018/code/maleToUnisex <moving-image-in-jrc2018_FEMALE-space> <target-image-in-jrc_UNISEX-space> <output-file>
 ```
 
+* Using CMTK (forward)
+```
+# As an example, transform the JRC2018-Female to JRC2018-Unisex
+# Apply the forward transformation to the female template
+reformatx -o jrc18F-in-unisex-space.nrrd \
+   --floating JRC2018_FEMALE_40x.nrrd \
+   JRC2018_UNISEX_40x.nrrd \
+   /groups/saalfeld/public/jrc2018/transformations/jrc2018U-jrc2018F/jrc2018U-jrc2018F_Warp_cmtk.nrrd \
+   /groups/saalfeld/public/jrc2018/transformations/jrc2018U-jrc2018F/jrc2018U-jrc2018F_GenericAffine_cmtk
+```
+
+* Using CMTK (inverse)
+```
+# As an example, transform the JRC2018-Unisex to JRC2018-Female
+# Apply the inverse transformation to the unisex template
+reformatx -o jrc18U-in-female-space.nrrd \
+   --floating JRC2018_UNISEX_40x.nrrd \
+    JRC2018_FEMALE_40x.nrrd \
+   -i /groups/saalfeld/public/jrc2018/transformations/jrc2018U-jrc2018F/jrc2018U-jrc2018F_GenericAffine_cmtk \
+   /groups/saalfeld/public/jrc2018/transformations/jrc2018U-jrc2018F/jrc2018U-jrc2018F_Warp_cmtk.nrrd
+```
+
 ## VNC
 We have generated unisex, female and male ventral nerve cord templates.
 
