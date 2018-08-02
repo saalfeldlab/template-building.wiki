@@ -80,6 +80,7 @@ We have generated unisex, female and male ventral nerve cord templates.
 | ----------- | ------ | ------ | ---- |
 | 0.1882680 um isotropic | JRC2018_VNC_UNISEX_HRiso.nrrd | JRC2018_VNC_FEMALE_HRiso.nrrd | JRC2018_VNC_MALE_HRiso.nrrd |
 | 0.461122 x 0.461122 x 0.700000 um | JRC2018_VNC_UNISEX_447.nrrd | JRC2018_VNC_FEMALE_447.nrrd | JRC2018_VNC_MALE_447.nrrd |
+| 0.4 x 0.4 x 0.4 um | JRC2018_VNC_UNISEX_4iso.nrrd | JRC2018_VNC_FEMALE_4iso.nrrd | JRC2018_VNC_MALE_4iso.nrrd |
 
 ### Bridge transformation
 | Bridge | location |
