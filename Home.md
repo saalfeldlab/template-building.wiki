@@ -73,7 +73,9 @@ reformatx -o jrc18U-in-female-space.nrrd \
 ```
 
 ## VNC
-We have generated unisex, female and male ventral nerve cord templates.
+We have generated unisex, female and male ventral nerve cord templates, in this directory:
+
+`/groups/saalfeld/public/jrc2018VNC/ushort`
 
 ### Image file locations
 |  Resolution | Unisex | Female | Male |
