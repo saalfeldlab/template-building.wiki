@@ -19,5 +19,15 @@ Once distance transforms are computed for every transformed skeleton, we measure
 
 See the discussion in [the paper](https://www.biorxiv.org/content/early/2018/07/25/376384) for the benefits and drawbacks of this approach.
 
+#### Pairwise skeleton distances
 * The script [distDataPairComp](https://github.com/saalfeldlab/template-building/blob/master/scripts/distDataPairComp) performs steps (2) and (3) above.
   * Usage: `distDataPairComp <skeleton image A> <skeleton image B> <skeleton distance transform A> <skeleton distance transform B> <compartment label image> <filename suffix>`
+
+#### Tabulating data by compartment label
+The script [compartmentImageData](https://github.com/saalfeldlab/template-building/blob/master/scripts/compartmentImageData) does the following: 
+1) Finds all points belonging to a binary mask
+2) For each point, find the value of an image at that point, and find the compartment label at that point.
+3) Tabulate results and write a csv file where each row contains an image intensity value and compartment label - optionally write separate files per compartment label
+
+* Usage `compartmentImageData <output csv path> <image> <mask image> <compartment label image> <separate files by label?>
+* It calls [this code](https://github.com/saalfeldlab/template-building/blob/master/src/main/java/net/imglib2/histogram/DumpCompartmentData.java).
