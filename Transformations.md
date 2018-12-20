@@ -4,13 +4,13 @@ This library provides several scripts for applying spatial
 transformations to images or points / skeletons.
 
 ### Images
-Use the script renderTransformed to transform images.
+Use the script [renderTransformed](https://github.com/saalfeldlab/template-building/blob/master/scripts/renderTransformed) to transform images.
 
 ### Skeletons
-Use the script transformSwc to transform skeletons stored as swc files.
+Use the script [transformSwc](https://github.com/saalfeldlab/template-building/blob/master/scripts/transformSwc) to transform skeletons stored as swc files.
 
 ### Points
-Use the script transformPoints to transform skeletons stored as swc files.
+Use the script [transformPoints](https://github.com/saalfeldlab/template-building/blob/master/scripts/transformPoints) to transform skeletons stored as swc files.
 
 ### Bridging transformations
 We provide a number of spatial transformations that convert images or
