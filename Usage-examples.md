@@ -1,0 +1,2 @@
+## Prerequisites
+For these examples, we will use the [JFRC2010 template](https://github.com/VirtualFlyBrain/DrosAdultBRAINdomains/blob/master/template/JFRCtemplate2010.nrrd), the [JRC2018 Female template](https://figshare.com/s/afa673b1dcd163ad8f3f), and the [bridging transformation](https://figshare.com/s/e1edeb2f893d6111e7d4) between them
