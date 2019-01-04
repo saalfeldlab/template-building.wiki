@@ -1,2 +1,11 @@
 ## Prerequisites
-For these examples, we will use the [JFRC2010 template](https://github.com/VirtualFlyBrain/DrosAdultBRAINdomains/blob/master/template/JFRCtemplate2010.nrrd), the [JRC2018 Female template](https://figshare.com/s/afa673b1dcd163ad8f3f), and the [bridging transformation](https://figshare.com/s/e1edeb2f893d6111e7d4) between them
+Download the following for these examples:
+* The [JFRC2010 template](https://github.com/VirtualFlyBrain/DrosAdultBRAINdomains/blob/master/template/JFRCtemplate2010.nrrd)
+* The [JRC2018 Female template](https://figshare.com/s/afa673b1dcd163ad8f3f)
+* The [bridging transformation](https://figshare.com/s/e1edeb2f893d6111e7d4) between them
+
+Unzip the bridging transformation files, and convert the affine part to a text file with ANTs:
+```
+ConvertTransformFile 3 JRC2018F_JFRC2010_GenericAffine.mat JRC2018F_JFRC2010_Affine.mat --hm
+```
+
