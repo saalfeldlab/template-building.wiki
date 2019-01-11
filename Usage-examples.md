@@ -48,3 +48,21 @@ Transform an skeleton and write it to an output file
 ```
 transformSwc -s <swc skeleton file> -o <output file> -t <transform file>
 ```
+
+Transform multiple skeletons with the same transforms:
+```
+transformSwc \
+   -s <swc skeleton file 1> -o <output file 1> \ 
+   -s <swc skeleton file 2> -o <output file 2> \
+   -t <transform file>
+```
+
+
+Transform a skeleton with a sequence of transforms (some inverted).
+In this example the inverse of the third transform is applied:
+```
+transformSwc \
+   -s <swc skeleton file> -o <output file> \ 
+   -t <transform file 1> -t <transform file 2> -t inverse <transform file 3>
+```
+
