@@ -11,4 +11,40 @@
 ConvertTransformFile 3 JRC2018F_JFRC2010_GenericAffine.mat JRC2018F_JFRC2010_Affine.mat --hm
 ```
 
+## Transforming skeletons 
+We recommend using the [transformSwc](https://github.com/saalfeldlab/template-building/blob/master/scripts/transformSwc) shell script or the [transform_swc](https://github.com/saalfeldlab/template-building/blob/master/fiji/transform_swc.groovy) fiji script.
 
+#### Shell script options
+You can see a summary of the options by running 
+
+```
+$ transformSwc --help
+Usage: input parser [options]
+  Options:
+    -d, --directory
+       Directory containing skeletons
+    --exclude
+       Exclusion pattern: Files matching the given regular expression will be
+       ignored. Only relevant when pass a directory
+    -h, --help
+       Print this help message
+       Default: false
+    --include
+       Matching pattern: Files not matching the given regular expression will be
+       ignored.  Only relevant when passing a directory
+    -o, --output
+       Output skeleton file names. Must have one output for every input
+       skeleton, and pass outputfile paths in the same order as the input sketons.
+    -s, --skeleton
+       Input skeletons. Can pass multiple skeletons
+    --suffix
+       Suffix applied to output files when passing a directory.
+       Default: _transformed
+    -t, --transform
+       Transforms
+```
+##### Basic usage
+Transform an skeleton and write it to an output file
+```
+transformSwc -s <swc skeleton file> -o <output file> -t <transform file>
+```
