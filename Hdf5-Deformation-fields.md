@@ -31,5 +31,7 @@ Store an affine transform and a deformation field as dataset in the HDF5 or N5 s
 * `quantization_multiplier` stores quantization multiplier as a `double` (see below).
 
 ### Quantization
+If the datatype is an integer type, the stored values are interpreted as quantized continuous values, where the continuous values are obtained by multiplying with the `quantization_multiplier` attribute, which must be present.  Specifically:
+* `vector_displacement_i = quantization_multiplier * (double) integer_value_i`
 
 ## Code and usage examples
