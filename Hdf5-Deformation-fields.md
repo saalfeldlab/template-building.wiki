@@ -19,11 +19,17 @@ Store an affine transform and a deformation field as dataset in the HDF5 or N5 s
 * [Data type](https://support.hdfgroup.org/HDF5/doc1.6/UG/11_Datatypes.html)
   * Data can be stored as floating point (`H5T_NATIVE_FLOAT`,`H5T_NATIVE_DOUBLE`) types
   * or as signed integer types (`H5T_NATIVE_CHAR`, `H5T_NATIVE_SHORT`, `H5T_NATIVE_INT`)
-  * If the type is an integer type, the dataset must stores a `quantization_multiplier` attribute (see below).
+    * If the type is an integer type, the dataset must stores a `quantization_multiplier` attribute (see below) and is interpreted as quantized continuous values (see below) 
 
 ### Affine
+* The affine part of a transformation is stored as a double array of length 12 in the `affine` attribute.
+* It is interpreted as a`3 x 4` matrix stored in row-major order, and is the upper `3 x 4` submatrix of the `4 x 4` matrix in [homogeneous coordinates](https://en.wikipedia.org/wiki/Homogeneous_coordinates#Use_in_computer_graphics)
 
 ### Attributes
+* `affine` stores the affine part of the transformation as a `double[12]` (see above).
+* `spacing` stores pixel spacing (resolution) as a `double[3]`
+* `quantization_multiplier` stores quantization multiplier as a `double` (see below).
 
+### Quantization
 
 ## Code and usage examples
