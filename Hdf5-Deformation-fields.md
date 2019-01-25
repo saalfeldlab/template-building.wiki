@@ -34,4 +34,10 @@ Store an affine transform and a deformation field as dataset in the HDF5 or N5 s
 If the datatype is an integer type, the stored values are interpreted as quantized continuous values, where the continuous values are obtained by multiplying with the `quantization_multiplier` attribute, which must be present.  Specifically:
 * `vector_displacement_i = quantization_multiplier * (double) integer_value_i`
 
+### Spatial extents
+Values stored at the discrete coordinate `(k,j,i,v)` in the 4D array correspond to the physical
+position: 
+* `(x, y, z) = ( spacing[0] * i, spacing[1] * j, spacing[2] * k )`
+
+
 ## Code and usage examples
