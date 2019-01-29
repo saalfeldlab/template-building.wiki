@@ -41,3 +41,17 @@ position:
 
 
 ## Code and usage examples
+
+
+<details>
+<summary><b>Forward and affines from H5 (Java)</b></summary>
+```
+N5Reader n5 = new N5HDF5Reader( hdf5Path, 32, 32, 32, 3 );
+AffineTransform3D forwardAffine = new AffineTransform3D();
+forwardAffine.set( n5.getAttribute( "dfield", N5DisplacementField.AFFINE_ATTR, double[].class ));
+
+AffineTransform3D reverseAffine = new AffineTransform3D();
+reverseAffine.set( n5.getAttribute( "invdfield", N5DisplacementField.AFFINE_ATTR, double[].class ));
+
+```
+</details>
