@@ -54,6 +54,7 @@ convertH5Transform transform.h5 cmtk_transform_prefix --cmtk
 
 </details>
 
+#### Converting the affine part of transforms
 
 <details>
 <summary><b>ANTs-compatible forward and inverse affines from H5 (Java)</b></summary>
