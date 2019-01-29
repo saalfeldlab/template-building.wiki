@@ -42,6 +42,18 @@ position:
 
 ## Code and usage examples
 
+### Converting transforms between types
+<details>
+<summary><b>CMTK-compatible affine and displacement fields from H5 (Terminal)</b></summary>
+
+Use the `[convertH5Transform](https://github.com/saalfeldlab/template-building/blob/master/scripts/convertH5Transform)` script, and give it `--cmtk` as the third argument.
+
+```bash
+convertH5Transform transform.h5 cmtk_transform_prefix --cmtk
+```
+
+</details>
+
 
 <details>
 <summary><b>ANTs-compatible forward and inverse affines from H5 (Java)</b></summary>
