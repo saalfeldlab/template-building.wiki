@@ -46,10 +46,29 @@ position:
 <details>
 <summary><b>CMTK-compatible affine and displacement fields from H5 (Terminal)</b></summary>
 
-Use the `[convertH5Transform](https://github.com/saalfeldlab/template-building/blob/master/scripts/convertH5Transform)` script, and give it `--cmtk` as the third argument.
+Use the [`convertH5Transform`](https://github.com/saalfeldlab/template-building/blob/master/scripts/convertH5Transform) script, and give it `--cmtk` as the third argument.
+
+This will produce a file ending in `.xform` containing the affine part, a file ending in `_fwd.nrrd` containing the forward deformable part, and a file ending in `_inv.nrrd` containing the inverse deformable part (if it is present in the h5 file).
 
 ```bash
 convertH5Transform transform.h5 cmtk_transform_prefix --cmtk
+```
+
+</details>
+
+<details>
+<summary><b>ANTS-compatible affine and displacement fields from H5 (Terminal)</b></summary>
+
+Use the [`convertH5Transform`](https://github.com/saalfeldlab/template-building/blob/master/scripts/convertH5Transform) script.  It's default behavior is to produce ANTs-compatible transforms,
+but you can explicitly give it the flag `--ants` as the third argument.
+
+This will produce a file ending in `.mat` containing the affine part, a file ending in `_fwd.nii` containing the forward deformable part, and a file ending in `_inv.nii` containing the inverse deformable part (if it is present in the h5 file).
+
+```bash
+convertH5Transform transform.h5 ants_transform_prefix
+
+# or
+# convertH5Transform transform.h5 cmtk_transform_prefix --ants
 ```
 
 </details>
