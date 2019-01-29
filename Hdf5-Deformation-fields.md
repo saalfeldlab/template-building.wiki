@@ -69,3 +69,18 @@ convertAffine transform.h5:invdfield inverse_affine_file.mat
 ```
 
 </details>
+
+<details>
+<summary><b>CMTK-compatible forward and inverse affines from H5 (Terminal)</b></summary>
+
+Use the `convertAffine` script, and give your output file name an `xform` extension
+
+```bash
+convertAffine transform.h5 forward_affine_file.xform
+
+# Anything after the colon ':' tells the script which dataset to use
+# 'invdfield' contains the inverrse transform
+convertAffine transform.h5:invdfield inverse_affine_file.xform
+```
+
+</details>
