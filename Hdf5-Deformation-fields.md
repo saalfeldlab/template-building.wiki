@@ -44,7 +44,7 @@ position:
 
 
 <details>
-<summary><b>Forward and affines from H5 (Java)</b></summary>
+<summary><b>ANTs-compatible forward and inverse affines from H5 (Java)</b></summary>
 
 ```java
 N5Reader n5 = new N5HDF5Reader( hdf5Path, 32, 32, 32, 3 );
@@ -53,6 +53,19 @@ forwardAffine.set( n5.getAttribute( "dfield", N5DisplacementField.AFFINE_ATTR, d
 
 AffineTransform3D reverseAffine = new AffineTransform3D();
 reverseAffine.set( n5.getAttribute( "invdfield", N5DisplacementField.AFFINE_ATTR, double[].class ));
+```
+
+</details>
+
+<details>
+<summary><b>ANTs-compatible forward and inverse affines from H5 (Terminal)</b></summary>
+
+```bash
+convertAffine transform.h5 forward_affine_file.mat
+
+# Anything after the colon ':' tells the script which dataset to use
+# 'invdfield' contains the inverrse transform
+convertAffine transform.h5:invdfield inverse_affine_file.mat
 ```
 
 </details>
