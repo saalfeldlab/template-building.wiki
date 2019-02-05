@@ -10,5 +10,5 @@ We tested two registration libraries: [ANTs](http://stnava.github.io/ANTs/) and 
 
 ### CMTK
 * [cmtkA](https://github.com/saalfeldlab/template-building/blob/master/registrationScripts/cmtkA)
-* [cmtkB](https://github.com/saalfeldlab/template-building/blob/master/registrationScripts/cmtkA)
-* [cmtkC](https://github.com/saalfeldlab/template-building/blob/master/registrationScripts/cmtkA)
+* [cmtkB](https://github.com/saalfeldlab/template-building/blob/master/registrationScripts/cmtkB)
+* [cmtkC](https://github.com/saalfeldlab/template-building/blob/master/registrationScripts/cmtkC)
