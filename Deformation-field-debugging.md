@@ -91,3 +91,6 @@ Part of the header of the downsampled image describing dimensions / sizes
 Note [nifti intent code](https://nifti.nimh.nih.gov/nifti-1/documentation/nifti1fields/nifti1fields_pages/group__NIFTI1__INTENT__CODES.html) changes, and `dim[5]` (holding the displacement vectors) is length 1 not 3.  The output file is too small: `186M`. For comparison, the file subsampled with imglib2 is `562M.`  I looked at the output, and it indeed looks like ants picked one 3d subset of the displacement field and downsampled that.
 
 Note `dim[0]` [stores the number of dimensions.](https://nifti.nimh.nih.gov/nifti-1/documentation/nifti1fields/nifti1fields_pages/dim.html/document_view)
+
+### Comparing transforming points
+Do my code and ANTs produce the same results when applying transforms written by ANTs?
