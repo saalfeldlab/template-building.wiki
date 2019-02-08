@@ -1,3 +1,14 @@
+## Nomenclature and conventions
+
+Bridging transformations are named with a prefix of the form: `TARGET_SOURCE`, where `TARGET` is the name of one template space, and `SOURCE` is the name of another [1].  This transform:
+* maps point coordinates in `TARGET` space to `SOURCE` space.
+* Is used to transform *images* in `SOURCE` space to `TARGET` space.
+
+[1] Following the convention set forth in [the NeuroAnatomy Toolbox's bridging registrations](https://github.com/jefferislab/BridgingRegistrations/blob/master/README.md#details).
+
+### Relationship to ANTs conventions
+Deformable registration with ANTs for `TARGET` and `SOURCE` generates output three output files,  an "Affine" file, a "Warp" file, and an "InverseWarp" file.
+
 ## Using transformations
 
 This library provides several scripts for applying spatial
