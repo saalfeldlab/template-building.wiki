@@ -7,7 +7,13 @@ Bridging transformations are named with a prefix of the form: `TARGET_SOURCE`, w
 [1] Following the convention set forth in [the NeuroAnatomy Toolbox's bridging registrations](https://github.com/jefferislab/BridgingRegistrations/blob/master/README.md#details).
 
 ### Relationship to ANTs conventions
-Deformable registration with ANTs for `TARGET` and `SOURCE` generates output three output files,  an "Affine" file, a "Warp" file, and an "InverseWarp" file.
+Deformable registration with ANTs for `TARGET` and `SOURCE` generates output three output files,  an "Affine" file, a "Warp" file, and an "InverseWarp" file. In this case the `TARGET_SOURCE` transform consists of these operations, in order:
+1) Apply the transform defined by the "Warp" field file
+2) Apply the transform defined by the "Affine" file.
+
+Similarly, the inverse transformation "`SOURCE_TARGET`" consists of these operations, in order:
+1) Apply the inverse of the transform defined by the "Affine" file.
+2) Apply the transform defined by the "InverseWarp" field file
 
 ## Using transformations
 
