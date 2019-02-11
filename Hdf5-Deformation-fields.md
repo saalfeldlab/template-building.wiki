@@ -12,7 +12,7 @@ Store an affine transform and a deformation field as dataset in the HDF5 or N5 s
 
 ### Deformation fields
 * Dimensionality
-  * Currently only 3D deformation fields are supported.  
+  * Currently only 3D deformation fields are supported.
   * They are stored as a 4D dataset, whose dimensions are ordered `[Z,Y,X,3]` where the last dimension varies fastest contains displacement vector components.
 
 * Block / cell size
@@ -45,6 +45,18 @@ position:
 This format can store both the forward and inverse transformations in a single file, and often each direction contains both an affine and deformable component (e.g., when the transform was found by ANTs - [see here](https://github.com/saalfeldlab/template-building/wiki/Transformations#relationship-to-ants-conventions) for ANTs conventions.  The order in which these transforms are applied is different, and so great care must be taken to ensure the transform are applied correctly.
 
 ## Code and usage examples
+
+### Inverse
+We take great care in applying the inverse transforms correctly, especially when it is the concatenation of an affine and deformable component.
+The safest way to proceed is to always obtain an invertible transform as follows:
+```java
+n5 = new N5HDF5Reader( hdf5Path, 32, 32, 32, 3);
+interp = new NLinearInterpolatorFactory<>();
+
+transform = N5DisplacementField.openInvertible( n5, new DoubleType(), interp );
+inverseTransform = transform.inverse();
+```
+
 
 ### Converting transforms between types
 <details>
