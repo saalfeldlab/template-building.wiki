@@ -41,6 +41,8 @@ Values stored at the discrete coordinate `(k,j,i,v)` in the 4D array correspond 
 position: 
 * `(x, y, z) = ( spacing[0] * i, spacing[1] * j, spacing[2] * k )`
 
+### Inverses
+This format can store both the forward and inverse transformations in a single file, and often each direction contains both an affine and deformable component (e.g., when the transform was found by ANTs - [see here](https://github.com/saalfeldlab/template-building/wiki/Transformations#relationship-to-ants-conventions) for ANTs conventions.  The order in which these transforms are applied is different, and so great care must be taken to ensure the transform are applied correctly.
 
 ## Code and usage examples
 
