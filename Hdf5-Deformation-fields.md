@@ -23,6 +23,20 @@ Store an affine transform and a deformation field as dataset in the HDF5 or N5 s
   * or as signed integer types (`H5T_NATIVE_CHAR`, `H5T_NATIVE_SHORT`, `H5T_NATIVE_INT`)
     * If the type is an integer type, the dataset must stores a `quantization_multiplier` attribute (see below) and is interpreted as quantized continuous values (see below) 
 
+#### Multi-resolution (optional)
+Downsampled versions of deformation fields may be stored in the same container as the original resolution in the same container. In this case, transformations are stored in datasets
+of the form `/<level>/dfield`, where `level` indicates the amount of downsampling, and `level=0` represents the full-resolution deformation field. For example an h5 file might contain
+these datasets:
+```
+/0/dfield
+/0/invdfield
+/1/dfield
+/1/invdfield
+/2/dfield
+/2/invdfield
+```
+where `/0/dfield` is the foward deformation field at full resolution, and `/2/invdfield` is the inverse deformation field at the lowest resolution.
+
 ### Affine
 * The affine part of a transformation is stored as a double array of length 12 in the `affine` attribute.
 * It is interpreted as a`3 x 4` matrix stored in row-major order, and is the upper `3 x 4` submatrix of the `4 x 4` matrix in [homogeneous coordinates](https://en.wikipedia.org/wiki/Homogeneous_coordinates#Use_in_computer_graphics)
