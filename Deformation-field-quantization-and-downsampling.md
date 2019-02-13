@@ -1,6 +1,6 @@
-This page describes the errors incurred when quantizing and downsampling deformation fields.
+Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Deformation-fields) for transformations enables quantization of displacement values to reduce file size.  It is also possible to store multiple displacement fields at different resolutions (downsample factors). Here we measure the errors incurred when quantizing and downsampling deformation fields, using our "bridging transformations." 
 
-## Results
+### Results
 <table border="1" class="dataframe">
   <thead>
     <tr>
