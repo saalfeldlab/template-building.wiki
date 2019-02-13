@@ -26,7 +26,7 @@ Usage: transformImage [-v] [--interpolation=<interpolation>] [-j=<nThreads>]
   -o, --output=<outputFiles> Output file for transformed image
   -r, --output-resolution=<outputResolution>[,<outputResolution>...]
                              The resolution at which to write the output
-  -s, --outputPixelSize=<outputSize>
+  -s, --outputImageSize=<outputSize>
                              Size of image output in pixels
   -t, --transform=<transformFiles>
                              Transformation file.
