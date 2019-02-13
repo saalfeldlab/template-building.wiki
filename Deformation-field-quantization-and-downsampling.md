@@ -1,0 +1,1 @@
+This page describes the errors incurred when quantizing and downsampling deformation fields.
