@@ -10,6 +10,29 @@
 ```
 ConvertTransformFile 3 JRC2018F_JFRC2010_GenericAffine.mat JRC2018F_JFRC2010_Affine.mat --hm
 ```
+## Transforming images
+We recommend using the [transformImage](https://github.com/saalfeldlab/template-building/blob/master/jgo/transformImage) shell script for transforming images.
+
+```
+Usage: transformImage [-v] [--interpolation=<interpolation>] [-j=<nThreads>]
+                    [-s=<outputSize>] -i=<inputFiles> [-i=<inputFiles>]...
+                    -o=<outputFiles> [-o=<outputFiles>]...
+                    [-r=<outputResolution>[,<outputResolution>...]]...
+                    [-t=<transformFiles>]...
+      --interpolation=<interpolation>
+                             Interpolation {LINEAR, NEAREST, LANCZOS}
+  -i, --input=<inputFiles>   Image file to transform
+  -j, --nThreads=<nThreads>  Number of rendering threads (default=1)
+  -o, --output=<outputFiles> Output file for transformed image
+  -r, --output-resolution=<outputResolution>[,<outputResolution>...]
+                             The resolution at which to write the output
+  -s, --outputPixelSize=<outputSize>
+                             Size of image output in pixels
+  -t, --transform=<transformFiles>
+                             Transformation file.
+  -v, --version              Prints version information and exits.
+
+```
 
 ## Transforming skeletons 
 We recommend using the [transformSwc](https://github.com/saalfeldlab/template-building/blob/master/scripts/transformSwc) shell script or the [transform_swc](https://github.com/saalfeldlab/template-building/blob/master/fiji/transform_swc.groovy) fiji script.
