@@ -6,7 +6,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
     <tr>
       <th>Target template</th>
       <th>Source template</th>
-      <th>Level</th>
+      <th>Downsample factor</th>
       <th>Direction</th>
       <th>mean</th>
       <th>median</th>
@@ -17,7 +17,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
     <tr>
       <th rowspan="18" valign="top">JRC2018F</th>
       <th rowspan="6" valign="top">FCWB</th>
-      <th rowspan="2" valign="top">0</th>
+      <th rowspan="2" valign="top">1</th>
       <th>ixfm</th>
       <td>0.006438</td>
       <td>0.002761</td>
@@ -30,7 +30,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
       <td>0.032244</td>
     </tr>
     <tr>
-      <th rowspan="2" valign="top">1</th>
+      <th rowspan="2" valign="top">2</th>
       <th>ixfm</th>
       <td>0.010077</td>
       <td>0.003238</td>
@@ -43,7 +43,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
       <td>0.318102</td>
     </tr>
     <tr>
-      <th rowspan="2" valign="top">2</th>
+      <th rowspan="2" valign="top">4</th>
       <th>ixfm</th>
       <td>0.028926</td>
       <td>0.004059</td>
@@ -57,7 +57,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
     </tr>
     <tr>
       <th rowspan="6" valign="top">JFRC2010</th>
-      <th rowspan="2" valign="top">0</th>
+      <th rowspan="2" valign="top">1</th>
       <th>ixfm</th>
       <td>0.011600</td>
       <td>0.011190</td>
@@ -70,7 +70,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
       <td>0.041042</td>
     </tr>
     <tr>
-      <th rowspan="2" valign="top">1</th>
+      <th rowspan="2" valign="top">2</th>
       <th>ixfm</th>
       <td>0.019622</td>
       <td>0.016937</td>
@@ -83,7 +83,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
       <td>0.269330</td>
     </tr>
     <tr>
-      <th rowspan="2" valign="top">2</th>
+      <th rowspan="2" valign="top">4</th>
       <th>ixfm</th>
       <td>0.062983</td>
       <td>0.049199</td>
@@ -97,7 +97,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
     </tr>
     <tr>
       <th rowspan="6" valign="top">JFRC2013</th>
-      <th rowspan="2" valign="top">0</th>
+      <th rowspan="2" valign="top">1</th>
       <th>ixfm</th>
       <td>0.010517</td>
       <td>0.010522</td>
@@ -110,7 +110,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
       <td>0.037541</td>
     </tr>
     <tr>
-      <th rowspan="2" valign="top">1</th>
+      <th rowspan="2" valign="top">2</th>
       <th>ixfm</th>
       <td>0.015921</td>
       <td>0.013978</td>
@@ -123,7 +123,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
       <td>0.201816</td>
     </tr>
     <tr>
-      <th rowspan="2" valign="top">2</th>
+      <th rowspan="2" valign="top">4</th>
       <th>ixfm</th>
       <td>0.045357</td>
       <td>0.028898</td>
@@ -138,7 +138,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
     <tr>
       <th rowspan="18" valign="top">JRC2018U</th>
       <th rowspan="6" valign="top">JFRC2010</th>
-      <th rowspan="2" valign="top">0</th>
+      <th rowspan="2" valign="top">1</th>
       <th>ixfm</th>
       <td>0.011587</td>
       <td>0.011152</td>
@@ -151,7 +151,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
       <td>0.042212</td>
     </tr>
     <tr>
-      <th rowspan="2" valign="top">1</th>
+      <th rowspan="2" valign="top">2</th>
       <th>ixfm</th>
       <td>0.019891</td>
       <td>0.017134</td>
@@ -164,7 +164,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
       <td>0.292309</td>
     </tr>
     <tr>
-      <th rowspan="2" valign="top">2</th>
+      <th rowspan="2" valign="top">4</th>
       <th>ixfm</th>
       <td>0.063698</td>
       <td>0.049757</td>
@@ -178,7 +178,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
     </tr>
     <tr>
       <th rowspan="6" valign="top">JFRC2013</th>
-      <th rowspan="2" valign="top">0</th>
+      <th rowspan="2" valign="top">1</th>
       <th>ixfm</th>
       <td>0.010220</td>
       <td>0.010311</td>
@@ -191,7 +191,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
       <td>0.037649</td>
     </tr>
     <tr>
-      <th rowspan="2" valign="top">1</th>
+      <th rowspan="2" valign="top">2</th>
       <th>ixfm</th>
       <td>0.015112</td>
       <td>0.013440</td>
@@ -204,7 +204,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
       <td>0.204005</td>
     </tr>
     <tr>
-      <th rowspan="2" valign="top">2</th>
+      <th rowspan="2" valign="top">4</th>
       <th>ixfm</th>
       <td>0.042249</td>
       <td>0.026443</td>
@@ -218,7 +218,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
     </tr>
     <tr>
       <th rowspan="6" valign="top">JRC2018F</th>
-      <th rowspan="2" valign="top">0</th>
+      <th rowspan="2" valign="top">1</th>
       <th>ixfm</th>
       <td>0.013220</td>
       <td>0.013031</td>
@@ -231,7 +231,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
       <td>0.037465</td>
     </tr>
     <tr>
-      <th rowspan="2" valign="top">1</th>
+      <th rowspan="2" valign="top">2</th>
       <th>ixfm</th>
       <td>0.013677</td>
       <td>0.013080</td>
@@ -244,7 +244,7 @@ Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Def
       <td>0.098704</td>
     </tr>
     <tr>
-      <th rowspan="2" valign="top">2</th>
+      <th rowspan="2" valign="top">4</th>
       <th>ixfm</th>
       <td>0.027382</td>
       <td>0.020838</td>
