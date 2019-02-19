@@ -10,6 +10,10 @@
 ```
 ConvertTransformFile 3 JRC2018F_JFRC2010_GenericAffine.mat JRC2018F_JFRC2010_Affine.mat --hm
 ```
+
+### Sample data
+Some of these examples use sample data that can be [downloaded from figshare](https://figshare.com/s/bb156ad5a4288cdc65a2).
+
 ## Transforming images
 We recommend using the [transformImage](https://github.com/saalfeldlab/template-building/blob/master/jgo/transformImage) shell script for transforming images.
 
