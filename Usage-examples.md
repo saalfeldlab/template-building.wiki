@@ -92,4 +92,10 @@ transformSwc \
    -s <swc skeleton file> -o <output file> \ 
    -t <transform file 1> -t <transform file 2> -t inverse <transform file 3>
 ```
+### Tutorial
+
+| FCWB space | JRC2018F space |
+| ---------- | -------------- |
+| <img src="https://raw.githubusercontent.com/wiki/saalfeldlab/template-building/images/jrc18-to-fcwb-swc-demo/MAX_FCWB_wNeuron.png" height="256"> | <img src="https://raw.githubusercontent.com/wiki/saalfeldlab/template-building/images/jrc18-to-fcwb-swc-demo/MAX_JRC2018_FEMALE_40x_wNeuron.png" height="256"> |
+
 
