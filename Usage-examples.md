@@ -58,6 +58,31 @@ Summary of arguments:
   * the field-of-view and image resolutions of the output image should be that of the `JRC2018F` template
 * `-t JRC2018F_FCWB_small.h5`
   * use the transform mapping `JRC2018F` to `FCWB` [see here](https://github.com/saalfeldlab/template-building/wiki/Transformations#nomenclature-and-conventions) for details on this nomenclature and directions of transforms
+* `-j 4`
+  * Use four threads for parallel rendering
+
+#### JRC2018F template to FCWB
+
+Uses [this sample data](https://figshare.com/s/bb156ad5a4288cdc65a2).
+
+```
+transformImage -i JRC2018_FEMALE_small.nrrd \
+    -o jrc18f-to-fcwb.nrrd \                                                                                             
+    -f FCWB_small.nrrd \
+    -t JRC2018F_FCWB_small.h5??i \
+    -j 4
+```
+Summary of arguments:
+* `-i JRC2018_FEMALE_small.nrrd` 
+  * the input image we to transform is the `FCWB` template
+* `-o jrc18f-to-fcwb.nrrd` 
+  * give the name of the output image
+* `-f FCWB_small.nrrd` 
+  * the field-of-view and image resolutions of the output image should be that of the `JRC2018F` template
+* `-t JRC2018F_FCWB_small.h5??i`
+  * use the inverse transform mapping `JRC2018F` to `FCWB` [see here](https://github.com/saalfeldlab/template-building/wiki/Transformations#nomenclature-and-conventions) for details on this nomenclature and directions of transforms
+* `-j 4`
+  * Use four threads for parallel rendering
 
 ## Transforming skeletons 
 We recommend using the [transformSwc](https://github.com/saalfeldlab/template-building/blob/master/scripts/transformSwc) shell script or the [transform_swc](https://github.com/saalfeldlab/template-building/blob/master/fiji/transform_swc.groovy) fiji script.
