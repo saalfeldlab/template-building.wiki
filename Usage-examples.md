@@ -38,6 +38,27 @@ Usage: transformImage [-v] [--interpolation=<interpolation>] [-j=<nThreads>]
 
 ```
 
+### Examples
+
+#### FCWB template to JRC2018F
+Uses [this sample data](https://figshare.com/s/bb156ad5a4288cdc65a2).
+```
+transformImage -i FCWB_small.nrrd \
+    -o fcwb-to-jrc18f.nrrd \
+    -f JRC2018_FEMALE_small.nrrd \
+    -t JRC2018F_FCWB_small.h5 \
+    -j 4
+```
+Summary of arguments:
+* `-i FCWB_small.nrrd` 
+  * the input image we to transform is the `FCWB` template
+* `-o  fcwb-to-jrc18f.nrrd` 
+  * give the name of the output image
+* `-f JRC2018_FEMALE_small.nrrd` 
+  * the field-of-view and image resolutions of the output image should be that of the `JRC2018F` template
+* `-t JRC2018F_FCWB_small.h5`
+  * use the transform mapping `JRC2018F` to `FCWB` [see here](https://github.com/saalfeldlab/template-building/wiki/Transformations#nomenclature-and-conventions) for details on this nomenclature and directions of transforms
+
 ## Transforming skeletons 
 We recommend using the [transformSwc](https://github.com/saalfeldlab/template-building/blob/master/scripts/transformSwc) shell script or the [transform_swc](https://github.com/saalfeldlab/template-building/blob/master/fiji/transform_swc.groovy) fiji script.
 
