@@ -57,7 +57,7 @@ Summary of arguments:
 * `-f JRC2018_FEMALE_small.nrrd` 
   * the field-of-view and image resolutions of the output image should be that of the `JRC2018F` template
 * `-t JRC2018F_FCWB_small.h5`
-  * use the transform mapping `JRC2018F` to `FCWB` [see here](https://github.com/saalfeldlab/template-building/wiki/Transformations#nomenclature-and-conventions) for details on this nomenclature and directions of transforms
+  * use the transform mapping `JRC2018F` to `FCWB` [see here](https://github.com/saalfeldlab/template-building/wiki/Transformations#nomenclature-and-conventions) for details on this nomenclature and directions of transforms.
 * `-j 4`
   * Use four threads for parallel rendering
 
@@ -80,7 +80,7 @@ Summary of arguments:
 * `-f FCWB_small.nrrd` 
   * the field-of-view and image resolutions of the output image should be that of the `JRC2018F` template
 * `-t JRC2018F_FCWB_small.h5??i`
-  * use the inverse transform mapping `JRC2018F` to `FCWB` [see here](https://github.com/saalfeldlab/template-building/wiki/Transformations#nomenclature-and-conventions) for details on this nomenclature and directions of transforms
+  * use the inverse transform mapping `JRC2018F` to `FCWB` [see here](https://github.com/saalfeldlab/template-building/wiki/Transformations#nomenclature-and-conventions) for details on this nomenclature and directions of transforms.
 * `-j 4`
   * Use four threads for parallel rendering
 
@@ -138,7 +138,24 @@ transformSwc \
    -s <swc skeleton file> -o <output file> \ 
    -t <transform file 1> -t <transform file 2> -t inverse <transform file 3>
 ```
-### Tutorial
+### Example - transform neuron skeleton from FCWB to JRC2018F
+Uses [this sample data](https://figshare.com/s/bb156ad5a4288cdc65a2).
+
+```
+transformNeuron \
+    -s GadMARCM-F000122_seg001_03.swc \
+    -o GadMARCM_xfm-to-jrc18f.swc \
+    -t JRC2018F_FCWB_small.h5??i
+```
+Summary of arguments:
+* `s GadMARCM-F000122_seg001_03.swc` 
+  * the input skeleton to transform
+* `-o GadMARCM_xfm-to-jrc18f.swc`
+  * the name of the output skeleton
+* `-t JRC2018F_FCWB_small.h5??i`
+  * use the inverse of the `JRC2018F_FCWB` because the inverse maps points from `FCWB` to `JRC2018F` [see here](https://github.com/saalfeldlab/template-building/wiki/Transformations#nomenclature-and-conventions) for details on this nomenclature and directions of transformations.
+
+#### Results
 
 | FCWB space | JRC2018F space |
 | ---------- | -------------- |
