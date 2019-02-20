@@ -175,6 +175,18 @@ convertDfield JRC2018F_FCWB_small.h5 JRC2018F_FCWB_small_fwd.nrrd
 
 # convert inverse deformation field
 convertDfield JRC2018F_FCWB_small.h5??i JRC2018F_FCWB_small_inv.nrrd
+
+# Use cmtk to apply transform to FCWB
+reformatx --floating FCWB_small.nrrd \
+    -o cmtk_fcwb-to-jrc18f.nrrd \
+    JRC2018_FEMALE_small.nrrd \
+    JRC2018F_FCWB_small_fwd.nrrd JRC2018_FEMALE_small.xform 
+
+# Use cmtk to apply transform to JRC2018F
+reformatx --floating JRC2018_FEMALE_small.nrrd \
+    -o cmtk_jrc18f-to-fcwb.nrrd \
+    FCWB_small.nrrd \
+    -i JRC2018_FEMALE_small.xform JRC2018F_FCWB_small_inv.nrrd 
 ```
 
 * `convertAffine`
