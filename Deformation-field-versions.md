@@ -1,7 +1,12 @@
-Our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Deformation-fields) for transformations
-enables quantization of displacement values to reduce file size.  It is also possible to store multiple displacement
-fields at different resolutions (downsample factors). Here we measure the errors incurred when quantizing and
-downsampling deformation fields, using our "bridging transformations." 
+We have two different versions of bridging transforms [available for download](https://www.janelia.org/open-science/jrc-2018-brain-templates).  Initial transforms were computed at high resolution using ANTs, but these are large enough to be impractical for distribution. Transforms at the highest resolution are available upon request.
+
+## Aug 2018 transforms
+
+Our initial transforms were downsampled to a resolution of 0.88um isotropic, using [this script](https://github.com/saalfeldlab/template-building/blob/master/scripts/antsResampleDfield).
+
+## Feb 2019 transforms
+
+We generated a new set of transformations using our [hdf5 format](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Deformation-fields) for transformations. These store quantized versions (to sighed shorts) of the full-resolution deformation field.  These are more similar to the original field than the downsampled fields we originally posted (difference guaranteed to be less than 0.04um).  We also include quantized fields downsampled by factors of two and four.
 
 ### Experiments
 
