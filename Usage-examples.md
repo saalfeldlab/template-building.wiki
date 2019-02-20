@@ -161,4 +161,15 @@ Summary of arguments:
 | ---------- | -------------- |
 | <img src="https://raw.githubusercontent.com/wiki/saalfeldlab/template-building/images/jrc18-to-fcwb-swc-demo/MAX_FCWB_wNeuron.png" height="256"> | <img src="https://raw.githubusercontent.com/wiki/saalfeldlab/template-building/images/jrc18-to-fcwb-swc-demo/MAX_JRC2018_FEMALE_40x_wNeuron.png" height="256"> |
 
+## Converting transforms
 
+### Example - convert an h5 transform to cmtk's format
+
+Uses [this sample data](https://figshare.com/s/bb156ad5a4288cdc65a2).
+
+```
+convertAffine JRC2018F_FCWB_small.h5 JRC2018_FEMALE_small.xform
+```
+
+* `convertAffine`
+  * `xform` is cmtk's extension for transformations
