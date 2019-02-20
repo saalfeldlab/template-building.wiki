@@ -169,6 +169,12 @@ Uses [this sample data](https://figshare.com/s/bb156ad5a4288cdc65a2).
 
 ```
 convertAffine JRC2018F_FCWB_small.h5 JRC2018_FEMALE_small.xform
+
+# convert forward deformation field
+convertDfield JRC2018F_FCWB_small.h5 JRC2018F_FCWB_small_fwd.nrrd
+
+# convert inverse deformation field
+convertDfield JRC2018F_FCWB_small.h5??i JRC2018F_FCWB_small_inv.nrrd
 ```
 
 * `convertAffine`
