@@ -92,7 +92,7 @@ Summary of arguments:
   * Use four threads for parallel rendering
 
 ## Transforming skeletons 
-We recommend using the [transformSwc](https://github.com/saalfeldlab/template-building/blob/master/scripts/transformSwc) shell script or the [transform_swc](https://github.com/saalfeldlab/template-building/blob/master/fiji/transform_swc.groovy) fiji script.
+These examples show how to transform neuronal skeletons stored as [swc files](http://research.mssm.edu/cnic/swc.html).  We recommend using the [transformSwc](https://github.com/saalfeldlab/template-building/blob/master/scripts/transformSwc) shell script or the [transform_swc](https://github.com/saalfeldlab/template-building/blob/master/fiji/transform_swc.groovy) fiji script.
 
 #### Shell script options
 You can see a summary of the options by running 
