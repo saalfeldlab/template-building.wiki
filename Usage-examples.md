@@ -6,7 +6,8 @@
 5) [CMTK example](https://github.com/saalfeldlab/template-building/wiki/Usage-examples#converting-transforms) - converting a h5 transform to CMTK-compatible format and applying it with CMTK's `reformatx`.
 
 ## Prerequisites
-Clone and install this repository:
+* Install [jgo](https://github.com/scijava/jgo)
+* Clone and install this repository:
 ```
 git clone https://github.com/saalfeldlab/template-building.git
 cd template-building
