@@ -17,6 +17,15 @@ mvn clean compile install
 ### Sample data
 Some of these examples use sample data that can be [downloaded from figshare](https://figshare.com/s/bb156ad5a4288cdc65a2).
 
+#### Image data
+Include are:
+* A downsampled version of the [JRC 2018 female](https://www.janelia.org/open-science/jrc-2018-brain-templates) template.
+* A downsampled version of the [FCWB](https://zenodo.org/record/10568#.XHBsbYV7m5N) template.
+
+#### Neuron
+The neuron skeleton included here comes from the [FlyCircuit database](http://flycircuit.tw/)
+and accessed through Greg Jefferis' [flycircuit R package](http://jefferis.github.io/flycircuit/)
+
 ## Transforming images
 We recommend using the [transformImage](https://github.com/saalfeldlab/template-building/blob/master/jgo/transformImage) shell script for transforming images.
 
