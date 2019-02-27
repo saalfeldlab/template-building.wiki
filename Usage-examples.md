@@ -205,7 +205,7 @@ reformatx --floating JRC2018_FEMALE_small.nrrd \
 * `convertAffine`
   * `xform` is cmtk's extension for transformations
 
-## Editing Swc file
+## Processing swc files
 
 Some common operations on swc neuron file are implemented by the script [processNeuron](https://github.com/saalfeldlab/template-building/blob/master/jgo/processNeuron):
 ```
@@ -225,4 +225,31 @@ Usage: <main class> [-h] [--set-radius=<radiusValue>] [-r=<radiusScaling>[,
                         Radius scaling
   -s=<skeletonPaths>    Input skeletons. You can provide multiple -s options
 
+```
+
+### Examples
+
+#### Scale spatial coordinates
+Scale x, y, and z coordinates by factors of 2, 3, and 4, respectively.
+```
+processNeuron -s GadMARCM-F000122_seg001_03.swc \ 
+  -o GadMARCM-F000122_seg001_03_scaledCoordinates.swc \
+  -c 2,3,4
+```
+
+#### Scale radii
+Scale radii by a factor of 10
+```
+processNeuron -s GadMARCM-F000122_seg001_03.swc \ 
+  -o GadMARCM-F000122_seg001_03_scaledCoordinates.swc \
+  -r 10
+```
+
+
+#### Set radius
+Set the value of the radius to `1.0` everywhere
+```
+processNeuron -s GadMARCM-F000122_seg001_03.swc \ 
+  -o GadMARCM-F000122_seg001_03_scaledCoordinates.swc \
+  --set-radius 1.0
 ```
