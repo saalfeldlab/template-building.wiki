@@ -158,6 +158,29 @@ transformSwc \
    -s <swc skeleton file> -o <output file> \ 
    -t <transform file 1> -t <transform file 2> -t inverse <transform file 3>
 ```
+
+
+##### Batch transforming files in a directory 
+`transformSwc` can operate on all files in a directory
+```
+transformSwc -d <directory> -t <transform>
+```
+applies the `transform` to all swc files in `directory`.  Use of the `-d` flag overrides any skeletons passed with `-s` flags.  In this case, the suffix `_transformed` is appended to any processed files.  The suffix can be changed using the ``--suffix` flag:
+```
+transformSwc -d <directory> -t <transform> --suffix _hippo
+```
+If you want to process some, not all, of the files in a directory, the `--include`` and `--exclude` flags let you pass a regular expression for files to include and exclude, respectively.  Note inclusions are are processed before exclusions.
+
+Example, to process files in a directory starting with an "a":
+```
+transformSwc -d <directory> -t <transform> --include '^a.*'
+```
+
+Example, to exclude files with a number anywhere in the file name:
+```
+transformSwc -d <directory> -t <transform> --exclude '.*[0-9].*'
+```
+
 ### Example - transform neuron skeleton from FCWB to JRC2018F
 Uses [this sample data](https://figshare.com/s/bb156ad5a4288cdc65a2).
 
