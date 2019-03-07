@@ -106,29 +106,35 @@ You can see a summary of the options by running
 
 ```
 $ transformSwc --help
-Usage: input parser [options]
-  Options:
-    -d, --directory
-       Directory containing skeletons
-    --exclude
-       Exclusion pattern: Files matching the given regular expression will be
-       ignored. Only relevant when pass a directory
-    -h, --help
-       Print this help message
-       Default: false
-    --include
-       Matching pattern: Files not matching the given regular expression will be
-       ignored.  Only relevant when passing a directory
-    -o, --output
-       Output skeleton file names. Must have one output for every input
-       skeleton, and pass outputfile paths in the same order as the input sketons.
-    -s, --skeleton
-       Input skeletons. Can pass multiple skeletons
-    --suffix
-       Suffix applied to output files when passing a directory.
-       Default: _transformed
-    -t, --transform
-       Transforms
+Usage: <main class> [-hv] [--dry-run] [--exclude=<excludeMatcher>]
+                    [--include=<includeMatcher>] [--suffix=<suffix>]
+                    [-d=<skeletonDirectory>] [-o=<outputSkeletonPaths>]...
+                    [-s=<skeletonPaths>]... [-t=<transforms>]...
+      --dry-run           Prints files to work on, but does nothing.
+      --exclude=<excludeMatcher>
+                          Exclusion pattern: Files matching the given regular
+                            expression will be ignored. Only relevant when pass a
+                            directory
+      --include=<includeMatcher>
+                          Matching pattern: Files not matching the given regular
+                            expression will be ignored.  Only relevant when passing
+                            a directory
+      --suffix=<suffix>   Suffix applied to output files when passing a directory.
+  -d, --directory=<skeletonDirectory>
+                          Directory containing skeletons
+  -h, --help              Print this help message
+  -o, --output=<outputSkeletonPaths>
+                          Output skeleton file names. Must have one output for every
+                            input skeleton, and pass outputfile paths in the same
+                            order as the input sketons.
+  -s, --skeleton=<skeletonPaths>
+                          Input skeletons. Can pass multiple skeletons
+  -t, --transform=<transforms>
+                          List of transforms.  Every transform that is passed will
+                            be applied to the skeletons in the order they are
+                            passed. -t <transform file path> applies the inverse of
+                            the given transform if possible.
+  -v, --version           Prints version information and exits.
 ```
 ##### Basic usage
 Transform an skeleton and write it to an output file
