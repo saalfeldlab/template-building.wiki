@@ -28,3 +28,11 @@ ANTs-style transformations specify both the forward and inverse transformation a
 ANTs diffeomorphic methods (SyN, BSplineSyN) generate forward and inverse deformation fields.  These can be "inverted" by supplying the file containing the inverse deformation, but not using a `?i` suffix.
 
 When using an [h5 transform file](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Deformation-fields) that stores both the forward and inverse fields, the `?i` suffix can be used to invert
+
+### Thin plate spline transforms
+
+Thin plate spline transforms are specified by text (.csv) files written by [BigWarp](https://imagej.net/BigWarp), and can be inverted using the `?i` suffix.  In this case, an iterative method using gradient descent ( see details below ).
+
+### Deformation field transform 
+
+General deformation fields can be inverted using the `?i` suffix. These are specified using 3D volumetric file formats (.nii, .nrrd). In this case, an iterative method using gradient descent ( see details below ).
