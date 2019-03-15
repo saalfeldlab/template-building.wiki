@@ -36,3 +36,19 @@ Thin plate spline transforms are specified by text (.csv) files written by [BigW
 ### Deformation field transform 
 
 General deformation fields can be inverted using the `?i` suffix. These are specified using 3D volumetric file formats (.nii, .nrrd). In this case, an iterative method using gradient descent ( see details below ).
+
+## Iterative inverse details
+
+We use a gradient descent method to find the inverse of a transformation, with a step size determined by a [backtracking line search](https://en.wikipedia.org/wiki/Backtracking_line_search). The implementation can be found [here](https://github.com/imglib/imglib2-realtransform/blob/94026d7f84a8cc3c9055c95c1873c0c7298a7d51/src/main/java/net/imglib2/realtransform/inverse/InverseRealTransformGradientDescent.java).
+
+### Parameters
+* Tolerance - the tolerable error (iteration stops once error falls below tolerance).
+* MaxIters  - the maximum number of search iterations
+* c         - Line search parameter determining adequate error decrease (see below). Must be in (0,1)
+* beta      - Line search parameter changing step size  (see below). Must be in (0,1)
+
+#### Line search parameters
+Given a direction `p`
+* A step size `s` is used if it satisfies the Armijo–Goldstein condition:  
+  * `f( x + sp ) < f(x) - c * s * dot( p, grad(f))`
+* if `s` does not satisfy the above, set `s = beta * s` and check again.
