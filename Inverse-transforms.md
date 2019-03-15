@@ -42,10 +42,25 @@ General deformation fields can be inverted using the `?i` suffix. These are spec
 We use a gradient descent method to find the inverse of a transformation, with a step size determined by a [backtracking line search](https://en.wikipedia.org/wiki/Backtracking_line_search). The implementation can be found [here](https://github.com/imglib/imglib2-realtransform/blob/94026d7f84a8cc3c9055c95c1873c0c7298a7d51/src/main/java/net/imglib2/realtransform/inverse/InverseRealTransformGradientDescent.java).
 
 ### Parameters
-* Tolerance - the tolerable error (iteration stops once error falls below tolerance).
-* MaxIters  - the maximum number of search iterations
-* c         - Line search parameter determining adequate error decrease (see below). Must be in (0,1)
-* beta      - Line search parameter changing step size  (see below). Must be in (0,1)
+* tolerance - the tolerable error (iteration stops once error falls below tolerance) `[double]`.
+* maxIters  - the maximum number of search iterations `[integer]`
+* c         - Line search parameter determining adequate error decrease (see below). Must be in (0,1) `[double]`
+* beta      - Line search parameter changing step size  (see below). Must be in (0,1) `[double]`
+
+#### Specifying parameters on the command line
+
+The the inverse of your transform will be transformed iteratively, you can specify the above parameters for the iterative inverse computation on the command line as illustrated in this example:
+
+* `-t a_deformation_field.nrrd?invopts;tolerance=0.01;maxIters=200;c=0.01;beta=0.5?i`
+
+Splitting this up into pieces, the form of the string should be:
+`<the file>?<the inverse parameters?i>
+
+where the inverse parameters must start with the string `invopts;` and is followed by strings of the form `<option>=<value>;`.  Note the equal signs and separating semicolons.  Not all parameters are required.  For example:
+
+* `-t a_deformation_field.nrrd?invopts;tolerance=0.01;maxIters=200?i`
+
+assigns the `tolerance` and `maxIters` parameters, using default values for `c` and `beta`.
 
 #### Line search parameters
 Given a direction `p`
