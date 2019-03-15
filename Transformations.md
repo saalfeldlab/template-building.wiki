@@ -44,6 +44,8 @@ points/skeletons from one template space to another.
 This library supports transformations created by both the ANTs and CMTK
 image registration packages as well as several custom formats. 
 
+This library makes it possible to apply the inverse of most types of readable transformations, though some need to be estimated iteratively, which we recommend avoiding if possible.  [See this page](https://github.com/saalfeldlab/template-building/wiki/Inverse-transforms) for details.
+
 ### ANTs
 
 #### Affine
@@ -68,6 +70,10 @@ CMTK parametrizes the non-linear part of its spatial transformation with
 B-Splines, usually stored as a compressed text file.  We do not
 currently support this format directly.  However, one can convert from
 this format to a displacement field using the script: cmtk2DField.
+
+### Bigwarp
+
+Thin plate splines produced by [BigWarp](https://imagej.net/BigWarp) are readable and apply-able. These are stored as plain-text (csv) files of point correspondences (with some extra book-keeping).
 
 ## Transform conversion
 ### ANTs to CMTK
