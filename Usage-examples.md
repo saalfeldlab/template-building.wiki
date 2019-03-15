@@ -95,6 +95,7 @@ Summary of arguments:
   * the field-of-view and image resolutions of the output image should be that of the `JRC2018F` template
 * `-t JRC2018F_FCWB_small.h5??i`
   * use the inverse transform mapping `JRC2018F` to `FCWB` [see here](https://github.com/saalfeldlab/template-building/wiki/Transformations#nomenclature-and-conventions) for details on this nomenclature and directions of transforms.
+  * See [this page](https://github.com/saalfeldlab/template-building/wiki/Inverse-transforms) for details on how inverses of transforms are handled.
 * `-j 4`
   * Use four threads for parallel rendering
 
