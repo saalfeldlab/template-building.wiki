@@ -51,4 +51,5 @@ We use a gradient descent method to find the inverse of a transformation, with a
 Given a direction `p`
 * A step size `s` is used if it satisfies the Armijo–Goldstein condition:  
   * `f( x + sp ) < f(x) - c * s * dot( p, grad(f))`
+    * where `dot( p, grad(f))` is the inner product of the direction (vector) `p` with the gradient of `f`
 * if `s` does not satisfy the above, set `s = beta * s` and check again.
