@@ -54,7 +54,8 @@ The the inverse of your transform will be transformed iteratively, you can speci
 * `-t a_deformation_field.nrrd?invopts;tolerance=0.01;maxIters=200;c=0.01;beta=0.5?i`
 
 Splitting this up into pieces, the form of the string should be:
-`<the file>?<the inverse parameters>?i`
+
+* `<the file>?<the inverse parameters>?i`
 
 where the inverse parameters must start with the string `invopts;` and is followed by strings of the form `<option>=<value>;`.  Note the equal signs and separating semicolons.  Not all parameters are required.  For example:
 
