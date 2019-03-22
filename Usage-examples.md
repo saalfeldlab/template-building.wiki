@@ -2,7 +2,9 @@
 1) [Prerequisites](https://github.com/saalfeldlab/template-building/wiki/Usage-examples#prerequisites) - installation and sample data
 2) [Transforming images](https://github.com/saalfeldlab/template-building/wiki/Usage-examples#transforming-images) - code for rendering and transforming images
 3) [Transforming neuron skeletons](https://github.com/saalfeldlab/template-building/wiki/Usage-examples#transforming-skeletons) - code for transforming neurons in swc format
-4) [Converting transforms](https://github.com/saalfeldlab/template-building/wiki/Usage-examples#converting-transforms) - utilities for converting between transform formats. 
+4) Converting transforms
+   * [Converting between formats](https://github.com/saalfeldlab/template-building/wiki/Usage-examples#converting-transforms)
+   *  [General transforms to deformation fields](https://github.com/saalfeldlab/template-building/wiki/Usage-examples#converting-arbitrary-transform-to-a-deformation-field)
 5) [CMTK example](https://github.com/saalfeldlab/template-building/wiki/Usage-examples#converting-transforms) - converting a h5 transform to CMTK-compatible format and applying it with CMTK's `reformatx`.
 6) [Processing swc's](https://github.com/saalfeldlab/template-building/wiki/Usage-examples#processing-swc-files) - process / edit swc neuron files
 
