@@ -261,6 +261,13 @@ Usage: <main class> [-f=<referenceImagePath>] -o=<outputFile> [-q=<nThreads>]
          Transformation file.
 ```
 
+### Example - iteratively compute the inverse of a deformation field
+```
+transform2Dfield
+   -t <deformation field>?<inverse-options>?i
+   -o <output file>
+```
+Read about details of iterative inverses [here](https://github.com/saalfeldlab/template-building/wiki/Inverse-transforms).
 
 ## Processing swc files
 
