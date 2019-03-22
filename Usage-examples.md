@@ -236,6 +236,30 @@ reformatx --floating JRC2018_FEMALE_small.nrrd \
 * `convertAffine`
   * `xform` is cmtk's extension for transformations
 
+### Converting arbitrary transform to a deformation field
+
+It may sometimes be useful to concatenate transformations to a single file.  Deformation fields, being the most general representation, is a natural choice.  The `transform2Dfield` implements this.
+
+```
+Usage: <main class> [-f=<referenceImagePath>] -o=<outputFile> [-q=<nThreads>]
+                    [-s=<outputSize>] [-r=<outputResolution>[,
+                    <outputResolution>...]]... [-t=<transformFiles>]...
+  -f, --reference=<referenceImagePath>
+         A reference image specifying the output size and resolution.
+  -o, --output=<outputFile>
+         Output file for transformed image
+  -q, --nThreads=<nThreads>
+         Number of threads.
+  -r, --output-resolution=<outputResolution>[,<outputResolution>...]
+         The resolution at which to write the output. Overrides reference image.
+  -s, --outputImageSize=<outputSize>
+         Size / field of view of image output in pixels.  Comma separated, e.g.
+           "200,250,300". Overrides reference image.
+  -t, --transform=<transformFiles>
+         Transformation file.
+```
+
+
 ## Processing swc files
 
 Some common operations on swc neuron file are implemented by the script [processNeuron](https://github.com/saalfeldlab/template-building/blob/master/jgo/processNeuron):
