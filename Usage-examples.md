@@ -269,6 +269,8 @@ transform2Dfield
 ```
 Read about details of iterative inverses [here](https://github.com/saalfeldlab/template-building/wiki/Inverse-transforms).
 
+A demonstration can be found [here](https://github.com/saalfeldlab/template-building/blob/master/scripts/demos/demo_invDfield.sh) using [this sample data](https://figshare.com/s/bb156ad5a4288cdc65a2).
+
 ## Processing swc files
 
 Some common operations on swc neuron file are implemented by the script [processNeuron](https://github.com/saalfeldlab/template-building/blob/master/jgo/processNeuron):
