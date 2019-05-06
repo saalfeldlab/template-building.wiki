@@ -11,3 +11,10 @@ ConvertImagePixelType tool.
 
 ## TODOs
 * Develop compressed transformation format as discussed with Greg (scaled 16bit integer offsets compressed with GZIP, stored as HDF5), provide converters to nrrd and nii, develop efficient warp tool (for both point coordinates and image volumes) that accepts the compressed format.
+
+## Jacobians
+See `/nrs/saalfeld/john/projects/flyChemStainAtlas/testElastixJacobian`
+
+Conclusions:
+  * using cmtk, `--jacobian-correct-global` and `--no-jacobian-correct-global` seem to give the same results
+    * `dfield_total_JacCorrect.nrrd` and `dfield_total_JacNoCorrect.nrrd` are the same 
