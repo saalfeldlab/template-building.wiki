@@ -18,3 +18,5 @@ See `/nrs/saalfeld/john/projects/flyChemStainAtlas/testElastixJacobian`
 Conclusions:
   * using cmtk, `--jacobian-correct-global` and `--no-jacobian-correct-global` seem to give the same results
     * `dfield_total_JacCorrect.nrrd` and `dfield_total_JacNoCorrect.nrrd` are the same 
+  * The ANTs and CMTK routines for computing jacobian are different.
+    * `dfield_total_JacANTS_stats.csv` and `dfield_total_JacNoCorrect_stats.csv` differ
