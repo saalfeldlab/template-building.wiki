@@ -10,7 +10,11 @@ ConvertImagePixelType tool.
 
 
 ## TODOs
+
+
+### DONE
 * Develop compressed transformation format as discussed with Greg (scaled 16bit integer offsets compressed with GZIP, stored as HDF5), provide converters to nrrd and nii, develop efficient warp tool (for both point coordinates and image volumes) that accepts the compressed format.
+  * see [Hdf5-Deformation-fields](https://github.com/saalfeldlab/template-building/wiki/Hdf5-Deformation-fields)
 
 ## Jacobians
 See `/nrs/saalfeld/john/projects/flyChemStainAtlas/testElastixJacobian`
