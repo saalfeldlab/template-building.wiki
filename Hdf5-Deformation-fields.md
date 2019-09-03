@@ -14,8 +14,11 @@ Store an affine transform and a deformation field as dataset in the HDF5 or N5 s
 
 ### Deformation fields
 * Dimensionality
-  * Currently only 3D deformation fields are supported.
-  * They are stored as a 4D dataset, whose dimensions are ordered `[Z,Y,X,3]` where the last dimension varies fastest contains displacement vector components.
+  * Currently 2D and 3D deformation fields are supported.
+  * 2D
+    * Displacement fields are stored as 3D datasets, whose dimensions are ordered `[Y,X,2]` where the last dimension varies fastest contains displacement vector 
+  * 3D
+    * Displacement fields are stored as 4D datasets, whose dimensions are ordered `[Z,Y,X,3]` where the last dimension varies fastest contains displacement vector components.
 
 * Block / cell size
   * Blocks must be of size `3` in their last dimension (i.e., block may not split across the displacement vector dimension). Otherwise, any block size is permissible.
@@ -40,22 +43,38 @@ these datasets:
 where `/0/dfield` is the foward deformation field at full resolution, and `/2/invdfield` is the inverse deformation field at the lowest resolution.
 
 ### Affine
-* The affine part of a transformation is stored as a double array of length 12 in the `affine` attribute.
-* It is interpreted as a`3 x 4` matrix stored in row-major order, and is the upper `3 x 4` submatrix of the `4 x 4` matrix in [homogeneous coordinates](https://en.wikipedia.org/wiki/Homogeneous_coordinates#Use_in_computer_graphics)
+* 2D
+  * The affine part of a transformation is stored as a double array of length 6 in the `affine` attribute.
+  * It is interpreted as a`2 x 3` matrix stored in row-major order, and is the upper `2 x 3` submatrix of the `3 x 3` matrix in [homogeneous coordinates](https://en.wikipedia.org/wiki/Homogeneous_coordinates#Use_in_computer_graphics)
+* 3D
+  * The affine part of a transformation is stored as a double array of length 12 in the `affine` attribute.
+  * It is interpreted as a`3 x 4` matrix stored in row-major order, and is the upper `3 x 4` submatrix of the `4 x 4` matrix in [homogeneous coordinates](https://en.wikipedia.org/wiki/Homogeneous_coordinates#Use_in_computer_graphics)
 
 ### Attributes
-* `affine` stores the affine part of the transformation as a `double[12]` (see above).
-* `spacing` stores pixel spacing (resolution) as a `double[3]`
 * `quantization_multiplier` stores quantization multiplier as a `double` (see below).
+* 2D 
+  * `affine` stores the affine part of the transformation as a `double[6]` (see above).
+  * `spacing` stores pixel spacing (resolution) as a `double[2]`
+* 3D
+  * `affine` stores the affine part of the transformation as a `double[12]` (see above).
+  * `spacing` stores pixel spacing (resolution) as a `double[3]`
+
 
 ### Quantization
 If the datatype is an integer type, the stored values are interpreted as quantized continuous values, where the continuous values are obtained by multiplying with the `quantization_multiplier` attribute, which must be present.  Specifically:
 * `vector_displacement_i = quantization_multiplier * (double) integer_value_i`
 
 ### Spatial extents
+#### 2D
+Values stored at the discrete coordinate `(j,i,v)` in the 3D array correspond to the physical
+position: 
+  * `(x, y) = ( spacing[0] * i, spacing[1] * j )`
+#### 3D
 Values stored at the discrete coordinate `(k,j,i,v)` in the 4D array correspond to the physical
 position: 
-* `(x, y, z) = ( spacing[0] * i, spacing[1] * j, spacing[2] * k )`
+  * `(x, y, z) = ( spacing[0] * i, spacing[1] * j, spacing[2] * k )`
+Values stored at the discrete coordinate `(k,j,i,v)` in the 4D array correspond to the physical
+position: 
 
 ### Inverses
 This format can store both the forward and inverse transformations in a single file, and often each direction contains both an affine and deformable component (e.g., when the transform was found by ANTs - [see here](https://github.com/saalfeldlab/template-building/wiki/Transformations#relationship-to-ants-conventions) for ANTs conventions.  The order in which these transforms are applied is different, and so great care must be taken to ensure the transform are applied correctly.
