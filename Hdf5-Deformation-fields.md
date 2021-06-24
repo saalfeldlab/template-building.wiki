@@ -18,9 +18,9 @@ Store an affine transform and a deformation field as dataset in the HDF5 or N5 s
 * Dimensionality
   * Currently 2D and 3D deformation fields are supported.
   * 2D
-    * Displacement fields are stored as 3D datasets, whose dimensions are ordered `[2,X,Y]` where the last dimension varies fastest contains displacement vector 
+    * Displacement fields are stored as 3D datasets, whose dimensions are ordered `[2,X,Y]` where the first dimension varies fastest contains displacement vector 
   * 3D
-    * Displacement fields are stored as 4D datasets, whose dimensions are ordered `[3,X,Y,Z]` where the last dimension varies fastest contains displacement vector components.
+    * Displacement fields are stored as 4D datasets, whose dimensions are ordered `[3,X,Y,Z]` where the first dimension varies fastest contains displacement vector components.
 
 * Block / cell size
   * Blocks must be of size `3` in their last dimension (i.e., block may not split across the displacement vector dimension). Otherwise, any block size is permissible.
@@ -68,14 +68,14 @@ If the datatype is an integer type, the stored values are interpreted as quantiz
 
 ### Spatial extents
 #### 2D
-Values stored at the discrete coordinate `(j,i,v)` in the 3D array correspond to the physical
+Values stored at the discrete coordinate `(v,i,j)` in the 3D array correspond to the physical
 position: 
   * `(x, y) = ( spacing[0] * i, spacing[1] * j )`
 #### 3D
-Values stored at the discrete coordinate `(k,j,i,v)` in the 4D array correspond to the physical
+Values stored at the discrete coordinate `(v,i,j,k)` in the 4D array correspond to the physical
 position: 
   * `(x, y, z) = ( spacing[0] * i, spacing[1] * j, spacing[2] * k )`
-Values stored at the discrete coordinate `(k,j,i,v)` in the 4D array correspond to the physical
+Values stored at the discrete coordinate `(v,i,j,k)` in the 4D array correspond to the physical
 position: 
 
 ### Inverses
@@ -87,7 +87,7 @@ This format can store both the forward and inverse transformations in a single f
 We take great care in applying the inverse transforms correctly, especially when it is the concatenation of an affine and deformable component.
 The safest way to proceed is to always obtain an invertible transform as follows:
 ```java
-n5 = new N5HDF5Reader( hdf5Path, 32, 32, 32, 3);
+n5 = new N5HDF5Reader( hdf5Path, 3, 32, 32, 32);
 interp = new NLinearInterpolatorFactory<>();
 
 transform = N5DisplacementField.openInvertible( n5, new DoubleType(), interp );
