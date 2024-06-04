@@ -18,9 +18,9 @@ Store an affine transform and a deformation field as dataset in the HDF5 or N5 s
 * Dimensionality
   * Currently 2D and 3D deformation fields are supported.
   * 2D
-    * Displacement fields are stored as 3D datasets, whose dimensions are ordered `[2,X,Y]` where the first dimension varies fastest contains displacement vector 
+    * Displacement fields are stored as 3D datasets, whose dimensions are ordered `[2,X,Y]` where the first dimension varies fastest in memory (i.e. F-order) contains displacement vector components.
   * 3D
-    * Displacement fields are stored as 4D datasets, whose dimensions are ordered `[3,X,Y,Z]` where the first dimension varies fastest contains displacement vector components.
+    * Displacement fields are stored as 4D datasets, whose dimensions are ordered `[3,X,Y,Z]` where the first dimension varies fastest in memory (i.e. F-order) contains displacement vector components.
 
 * Block / cell size
   * Blocks must be of size `3` in their last dimension (i.e., block may not split across the displacement vector dimension). Otherwise, any block size is permissible.
